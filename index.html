@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xưởng Đồ Án (xuongdoan): đồ án, luận văn, bản vẽ kỹ sư mọi ngành</title>
+<meta name="description" content="Xưởng Đồ Án: tài liệu tham khảo đồ án, luận văn, tiểu luận, bài tập lớn, báo cáo thực tập và bản vẽ kỹ sư mọi ngành, có ảnh xem trước và mã tài liệu riêng.">
+<meta property="og:title" content="Xưởng Đồ Án: Học hỏi, Nghiên cứu, Sáng tạo">
+<meta property="og:description" content="Đồ án, luận văn, tiểu luận và bản vẽ kỹ sư mọi ngành, chia sẻ với sự đồng ý của tác giả.">
+<meta property="og:image" content="https://xuongdoan.github.io/hero.jpg">
+<meta property="og:url" content="https://xuongdoan.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<link rel="canonical" href="https://xuongdoan.github.io/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Xưởng Đồ Án","alternateName":"xuongdoan","url":"https://xuongdoan.github.io/","logo":"https://xuongdoan.github.io/icon-192.png","slogan":"Học hỏi – Nghiên cứu – Sáng tạo","description":"Tài liệu tham khảo đồ án, luận văn, tiểu luận, bài tập lớn, báo cáo thực tập và bản vẽ kỹ sư mọi ngành."}</script>
+<link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="icon-192.png">
+<script src="config.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f7fb,#011a3a);--card:light-dark(#fff,#062a55);--ink:light-dark(#002a5c,#eaf2fc);--mute:light-dark(#4b5f78,#a3bad3);--line:light-dark(#dbe4ef,#15406f);--sea:#002a5c;--sea2:#0b4a9a;--sky:#5cb8ff;--pink:#f7931e;--pinkd:#e07a00;--ok:#14a37f;--soft:light-dark(#e8f1fc,#0a3466)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0 0 .45em;letter-spacing:-.01em}
+h1{font-size:clamp(36px,5.2vw,56px);font-weight:300}h1 b{font-weight:700}h2{font-size:clamp(28px,3.4vw,40px);font-weight:600}h3{font-size:21px;font-weight:600}
+a{color:inherit}
+button,.btn{font:600 16px "Hanken Grotesk",sans-serif;min-height:46px;padding:0 20px;border-radius:999px;border:1.5px solid transparent;cursor:pointer;background:var(--pink);color:#fff;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;transition:background .15s,transform .15s}
+button:hover,.btn:hover{background:var(--pinkd)}
+button.ghost,.btn.ghost{background:transparent;border-color:currentColor;color:inherit}
+button.ghost:hover,.btn.ghost:hover{background:color-mix(in srgb,currentColor 10%,transparent)}
+button.soft{background:var(--soft);color:var(--ink)}
+button:disabled{opacity:.55;cursor:wait}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+input,select,textarea{font:16px "Hanken Grotesk",sans-serif;width:100%;min-height:46px;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:var(--sky);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--sky) 35%,transparent)}
+label{display:block;font-weight:600;font-size:15px;margin:14px 0 6px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+.band{padding-block:clamp(32px,5vw,72px)}
+.note{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,#001f47 95%,transparent);border-bottom:1px solid rgba(92,184,255,.18);backdrop-filter:blur(10px);color:#fff}
+header .wrap{display:flex;align-items:center;gap:12px;min-height:68px}
+header nav{flex:1 1 auto;min-width:0}
+#cartBtn{flex:none}
+@media(max-width:760px){header .wrap{flex-wrap:wrap;gap:6px 10px;padding-block:6px}.logo{margin-right:auto}header nav{order:3;flex-basis:100%}.logo img{height:44px}}
+.logo{font-weight:700;font-size:21px;text-decoration:none;display:flex;align-items:center;gap:10px;flex:none}
+.logo img{height:52px;width:auto;display:block}
+#hq{width:200px;min-height:42px;border-radius:999px;background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#fff}
+#hq::placeholder{color:#b9cde3}
+nav a[aria-current=page]{box-shadow:inset 0 -3px 0 var(--pink)}
+@media(max-width:1100px){#hq{display:none}}
+nav{display:flex;gap:2px;overflow-x:auto}
+nav a{flex:none;text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:500;min-height:44px;display:flex;align-items:center;color:#c9dcef}
+nav a:hover{color:#fff}
+nav a[aria-current=page]{background:rgba(143,211,255,.16);color:#fff}
+#cartBtn{background:#fff;color:var(--sea)}
+#cartBtn b{background:var(--pink);color:#fff;border-radius:99px;padding:0 8px;font-size:13px;min-width:22px}
+</style>
+<header>
+ <div class="wrap">
+  <a class="logo" href="#home" aria-label="Xưởng Đồ Án, trang chủ"><img src="logo.png" width="325" height="85" alt="Xưởng Đồ Án: Học hỏi, Nghiên cứu, Sáng tạo"></a>
+  <nav aria-label="Trang">
+   <a href="#home">Tài liệu</a><a href="#ky-gui">Ký gửi</a><a href="#ctv">Cộng tác viên</a><a href="#ban-lai">Bán cho chúng tôi</a><a href="#dieu-khoan">Điều khoản</a>
+  </nav>
+  <input id="hq" type="search" placeholder="Tìm kiếm…" aria-label="Tìm tài liệu">
+  <button id="cartBtn" type="button">Giỏ hàng <b id="cartN">0</b></button>
+ </div>
+</header>
+
+<main>
+<section id="v-home" class="view">
+<style>
+.hero{background:var(--sea);color:#fff;position:relative;overflow:hidden}
+.hero{background:linear-gradient(120deg,#001f47,#003a80 70%,#0b4a9a)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 70% at 90% 10%,rgba(92,184,255,.3),transparent 60%)}
+.hero::after{content:"";position:absolute;z-index:0;left:-10%;right:40%;bottom:-104px;height:120px;border-radius:50%;border-top:8px solid var(--pink);opacity:.9;pointer-events:none}
+.hero .wrap{z-index:1}
+.heroimg{width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.6)}
+.brand{font-size:clamp(34px,4.6vw,58px);font-weight:700;letter-spacing:-.01em;margin:0}.brand span{color:var(--pink)}
+@media(max-width:560px){.tagline::before,.tagline::after{display:none}}
+.tagline{display:flex;align-items:center;gap:12px;font-style:italic;font-size:clamp(18px,2.2vw,24px);color:#fff;margin:4px 0 10px}.tagline::before,.tagline::after{content:"";height:2px;width:40px;background:#fff;opacity:.7}
+.lead em{font-style:normal;color:var(--pink);font-weight:600}
+.dg{display:inline-block;margin:14px 0 0;padding:6px 14px;border-radius:999px;background:rgba(247,147,30,.16);border:1px solid rgba(247,147,30,.55);color:#fff}.dg b{color:var(--pink)}
+.feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:14px 0 4px;max-width:520px}
+.feats div{text-align:center;font-size:13px;line-height:1.3;color:#eaf2fc;padding:4px 8px;border-left:1px solid rgba(255,255,255,.22)}.feats div:first-child{border-left:0}
+.feats svg{display:block;margin:0 auto 4px;width:26px;height:26px}
+.hero.band{padding-block:clamp(22px,3vw,44px)}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:16px}
+@media(max-width:480px){.feats{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}.feats div:nth-child(3){border-left:0}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero p.lead{font-size:18px;color:#c9dcef;max-width:34em}
+.ask{margin-top:18px;background:rgba(255,255,255,.08);border:1px solid rgba(143,211,255,.3);border-radius:18px;padding:12px 14px}
+.ask label{margin:0 0 6px;color:#fff;font-size:14px}
+.ask .in{display:flex;gap:8px;flex-wrap:wrap}
+.ask input{flex:1 1 240px;background:#fff;color:var(--sea);border-color:transparent}
+#aiOut{margin-top:12px;color:#e9f2fb;font-size:15px}
+#aiOut .pick{display:flex;justify-content:space-between;gap:10px;align-items:center;background:rgba(255,255,255,.08);border-radius:12px;padding:10px 12px;margin-top:8px;flex-wrap:wrap}
+#aiOut .pick button{min-height:38px;padding:0 14px;font-size:14px}
+.stats{display:flex;gap:34px;flex-wrap:wrap;margin-top:26px}
+.stats b{display:block;font-size:32px;font-weight:700;color:var(--sky);line-height:1.1}
+.stats span{font-size:14px;color:#c9dcef}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:440px;margin:auto}}
+</style>
+<div class="hero band">
+ <div class="wrap">
+  <div>
+   <h1 class="brand">XƯỞNG <span>ĐỒ ÁN</span></h1>
+   <p class="tagline">Học hỏi – Nghiên cứu – Sáng tạo</p>
+   <p class="lead" style="margin:0">Cùng bạn hiện thực hóa <em>ý tưởng</em>, kiến tạo giá trị <em>tri thức</em>.</p>
+   <div class="feats">
+    <div><svg width="34" height="34" viewBox="0 0 40 40" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M5 9c5-2 10-2 15 2 5-4 10-4 15-2v22c-5-2-10-2-15 2-5-4-10-4-15-2zM20 11v22"/></svg>Tài liệu phong phú</div>
+    <div><svg width="34" height="34" viewBox="0 0 40 40" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><circle cx="20" cy="13" r="5"/><circle cx="9" cy="16" r="3.5"/><circle cx="31" cy="16" r="3.5"/><path d="M11 32c0-6 4-10 9-10s9 4 9 10M3 30c0-4 2-7 6-7M37 30c0-4-2-7-6-7"/></svg>Cộng đồng học thuật</div>
+    <div><svg width="34" height="34" viewBox="0 0 40 40" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M14 26c-3-2-5-6-5-9a11 11 0 0 1 22 0c0 3-2 7-5 9v4H14zM16 34h8M20 2v3M5 8l2 2M35 8l-2 2"/></svg>Hỗ trợ chuyên sâu</div>
+    <div><svg width="34" height="34" viewBox="0 0 40 40" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M12 6h16v9a8 8 0 0 1-16 0zM12 9H6c0 5 3 8 6 8M28 9h6c0 5-3 8-6 8M20 23v6M13 34h14l-2-5H15z"/></svg>Kết nối thành công</div>
+   </div>
+   <p class="dg">Đồng giá <b>350.000 đ</b> mỗi bộ tài liệu</p>
+   <div class="cta"><a class="btn" href="#list">Khám phá ngay →</a><a class="btn ghost" href="#lien-he" style="color:#fff">Liên hệ</a></div>
+   <form class="ask" id="fAsk">
+    <label for="askQ">Trợ lý AI tìm tài liệu</label>
+    <div class="in"><input id="askQ" placeholder="Ví dụ: em cần tham khảo đồ án cung cấp điện cho phân xưởng"><button type="submit" id="askBtn">Gợi ý cho tôi</button></div>
+    <div id="aiOut" aria-live="polite"></div>
+   </form>
+  </div>
+  <img class="heroimg" src="hero.jpg" width="852" height="511" alt="Mũ bảo hộ mang logo Xưởng Đồ Án, chồng sách, bản vẽ kỹ thuật và bóng đèn ý tưởng trước khu công nghiệp">
+ </div>
+</div>
+
+<style>
+.trust{background:var(--card);border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;padding-block:22px}
+.trust div{display:flex;gap:12px;align-items:flex-start}
+.trust svg{flex:none}
+.trust b{display:block}
+.trust span{font-size:14px;color:var(--mute)}
+</style>
+<div class="trust"><div class="wrap">
+ <div><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="var(--soft)"/><path d="M11 18l5 5 9-10" fill="none" stroke="var(--pink)" stroke-width="2.6"/></svg><p style="margin:0"><b>Có văn bản đồng ý của tác giả</b><span>Mỗi tài liệu được kiểm tra nguồn gốc trước khi đăng.</span></p></div>
+ <div><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="var(--soft)"/><circle cx="18" cy="18" r="6" fill="none" stroke="var(--pink)" stroke-width="2.6"/><path d="M7 18c3-5 7-7 11-7s8 2 11 7c-3 5-7 7-11 7s-8-2-11-7z" fill="none" stroke="var(--pink)" stroke-width="2"/></svg><p style="margin:0"><b>Xem trước trước khi mua</b><span>Bản xem trước có watermark cho từng tài liệu.</span></p></div>
+ <div><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="var(--soft)"/><path d="M11 20a7 7 0 1 0 2-8M11 9v5h5" fill="none" stroke="var(--pink)" stroke-width="2.6"/></svg><p style="margin:0"><b>Hoàn tiền trong 7 ngày</b><span>Khi file lỗi hoặc khác rõ rệt với mô tả.</span></p></div>
+</div></div>
+
+<style>
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin-bottom:18px}
+.tools>div{flex:1 1 200px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:14px}
+.chip{flex:none;background:var(--card);color:var(--ink);border:1.5px solid var(--line);font-weight:500;min-height:42px}
+.chip:hover{background:var(--soft)}
+.chip[aria-pressed=true]{background:var(--sea);color:#fff;border-color:var(--sea)}
+:root[data-theme=dark] .chip[aria-pressed=true]{background:var(--sky);color:var(--sea);border-color:var(--sky)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chip[aria-pressed=true]{background:var(--sky);color:var(--sea);border-color:var(--sky)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px -14px rgba(10,37,64,.35)}
+.th{height:132px;position:relative;display:flex;align-items:flex-end;padding:14px;color:#fff}
+.th svg{position:absolute;right:12px;top:12px;opacity:.9}
+.th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.th.has::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(0,31,71,.85))}
+.th .tag{position:relative;z-index:1}
+.code{font:600 13px ui-monospace,Consolas,monospace;color:var(--pink)}
+.gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:12px 0;border-radius:14px}
+.gal img{flex:none;width:100%;max-height:58vh;object-fit:contain;scroll-snap-align:start;border-radius:12px;border:1px solid var(--line);background:#fff}
+.galnav{display:flex;gap:8px;justify-content:flex-end}
+.qr{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:18px;align-items:start;margin-top:14px}
+.qr img{width:100%;border-radius:12px;background:#fff}
+.qr dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px}
+.qr dt{color:var(--mute)}.qr dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+@media(max-width:520px){.qr{grid-template-columns:minmax(0,1fr)}}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.tag{font-size:13px;font-weight:600;background:rgba(255,255,255,.18);padding:3px 10px;border-radius:99px}
+.bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cat{font-size:13px;font-weight:600;color:var(--mute)}
+.card h3{font-size:18px;margin:0;line-height:1.3}
+.meta{font-size:14px;color:var(--mute)}
+.badges{display:flex;gap:6px;flex-wrap:wrap}
+.badges span{font-size:13px;background:var(--soft);padding:2px 9px;border-radius:99px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:8px;flex-wrap:wrap}
+.price{font-size:22px;font-weight:700}
+.row .acts{display:flex;gap:8px}
+.row button{min-height:42px;padding:0 16px}
+.empty{padding:44px;text-align:center;color:var(--mute);background:var(--card);border-radius:18px;border:1px dashed var(--line)}
+</style>
+<div class="band wrap" id="list">
+ <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap"><h2>Kho tài liệu</h2><span class="note" id="count"></span></div>
+ <div class="tools">
+  <div><label for="q">Tìm theo tên đề tài</label><input id="q" type="search" placeholder="Hộp giảm tốc, nhà phố, PLC, chuyển đổi số…"></div>
+  <div style="flex:0 1 210px"><label for="loai">Loại tài liệu</label><select id="loai"></select></div>
+  <div style="flex:0 1 210px"><label for="sort">Sắp xếp</label><select id="sort"><option value="new">Mới đăng</option><option value="az">Tên A đến Z</option></select></div>
+ </div>
+ <div class="chips" id="chips"></div>
+ <div class="grid" id="grid"></div>
+</div>
+
+<style>
+.how{background:var(--soft)}
+.how ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.how li{background:var(--card);border-radius:18px;padding:20px;border:1px solid var(--line)}
+.how li b{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--sea);color:var(--sky);font-size:18px;margin-bottom:12px}
+</style>
+<div class="how band"><div class="wrap">
+ <h2>Mua tài liệu trong ba bước</h2>
+ <ol><li><b>1</b><h3>Chọn và xem trước</h3>Xem mục lục, số trang, định dạng file và các trang xem trước.</li><li><b>2</b><h3>Thanh toán</h3>Chuyển khoản qua mã QR hoặc ví điện tử.</li><li><b>3</b><h3>Nhận file ngay</h3>Đường dẫn tải gửi về email sau khi thanh toán thành công.</li></ol>
+</div></div>
+</section>
+
+<section id="v-ky-gui" class="view" hidden>
+<style>
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:start}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+.steps{list-style:none;padding:0;margin:22px 0;display:grid;gap:12px;counter-reset:s}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px 16px 64px;position:relative;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:10px;background:var(--soft);color:var(--pink);font-weight:700;display:grid;place-items:center}
+.steps b{display:block}
+.form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,34px);box-shadow:0 20px 50px -30px rgba(10,37,64,.4)}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:15px}
+.check input{width:20px;min-height:20px;margin-top:3px;flex:none;accent-color:var(--pink)}
+.split3{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:0 14px}
+.msg{margin-top:14px;padding:12px 16px;border-radius:12px;background:color-mix(in srgb,var(--ok) 14%,transparent);display:none}
+.msg.on{display:block}
+.share{display:flex;height:44px;border-radius:12px;overflow:hidden;margin:14px 0 6px;font-weight:600;color:#fff;font-size:15px}
+.share div{display:flex;align-items:center;padding-inline:14px}
+.aiRow{display:flex;justify-content:space-between;align-items:end;gap:10px;flex-wrap:wrap}
+.aiRow button{min-height:38px;font-size:14px;padding:0 14px}
+</style>
+<div class="band wrap split">
+ <div>
+  <h2>Ký gửi tài liệu, nhận 60% mỗi lượt bán</h2>
+  <p>Bạn giữ quyền tác giả. Chúng tôi lo trình bày, bán hàng và giao file.</p>
+  <div class="share" aria-label="Chia doanh thu mỗi lượt bán"><div style="width:60%;background:var(--sea)">Tác giả 60%</div><div style="width:40%;background:var(--pink)">Nền tảng 40%</div></div>
+  <p class="note">Tỷ lệ chia là đề xuất ban đầu, có thể điều chỉnh.</p>
+  <ol class="steps">
+   <li><b>Gửi thông tin và file</b>Thuyết minh, bản vẽ, mã nguồn, file 3D nếu có.</li>
+   <li><b>Kiểm duyệt trong 3 ngày làm việc</b>Kiểm tra trùng lặp, độ đầy đủ và xác nhận quyền tác giả.</li>
+   <li><b>Đăng bán</b>Chúng tôi viết mô tả, tạo bản xem trước có watermark.</li>
+   <li><b>Nhận tiền hằng tháng</b>Đối soát theo từng lượt bán, chuyển khoản trước ngày 10.</li>
+  </ol>
+  <div class="cbox">Cần hỗ trợ? <a href="https://zalo.me/0397781131" target="_blank" rel="noopener">Zalo 0397.781.131</a> · <a href="mailto:qtgchannel@gmail.com">qtgchannel@gmail.com</a></div>
+ </div>
+ <form class="form" id="fConsign" novalidate><div class="hp" aria-hidden="true"><label for="fConsign-w">Website</label><input id="fConsign-w" tabindex="-1" autocomplete="off"></div>
+  <h3>Thông tin tài liệu ký gửi</h3>
+  <div class="split3">
+   <div><label for="c-name">Họ và tên</label><input id="c-name" autocomplete="name"></div>
+   <div><label for="c-contact">Email hoặc số Zalo</label><input id="c-contact"></div>
+  </div>
+  <label for="c-title">Tên đề tài</label><input id="c-title" placeholder="Ví dụ: Thiết kế hệ dẫn động xích tải">
+  <div class="split3">
+   <div><label for="c-cat">Ngành</label><select id="c-cat"></select></div>
+   <div><label for="c-loai">Loại tài liệu</label><select id="c-loai"></select></div>
+  </div>
+  <label for="c-price">Giá đề xuất (VNĐ)</label><input id="c-price" type="number" min="0" step="10000" inputmode="numeric">
+  <div class="aiRow"><label for="c-desc">Mô tả nội dung</label><button type="button" class="soft" id="aiDesc">AI viết mô tả</button></div>
+  <textarea id="c-desc" rows="5" placeholder="Số trang, số bản vẽ, định dạng file. Với luận văn: năm bảo vệ."></textarea>
+  <p class="note" id="aiDescNote">AI soạn bản nháp từ tên đề tài, ngành và loại. Hãy sửa lại cho đúng với tài liệu thật.</p>
+  <label for="c-link">Đường dẫn thư mục file (Google Drive hoặc tương tự)</label><input id="c-link" type="url" placeholder="https://">
+  <label class="check" for="c-own"><input id="c-own" type="checkbox"> Tôi là tác giả hoặc được tất cả đồng tác giả ủy quyền bằng văn bản để bán tài liệu này.</label>
+  <label class="check" for="c-nda"><input id="c-nda" type="checkbox"> Với bản vẽ dự án thực tế: bản vẽ không thuộc thỏa thuận bảo mật với công ty hay chủ đầu tư.</label>
+  <label class="check" for="c-terms"><input id="c-terms" type="checkbox"> Tôi đồng ý với điều khoản ký gửi và tỷ lệ chia doanh thu.</label>
+  <div style="margin-top:20px"><button type="submit">Gửi yêu cầu ký gửi</button></div>
+  <div class="msg" id="mConsign" role="status"></div>
+ </form>
+</div>
+</section>
+
+<section id="v-ctv" class="view" hidden>
+<style>
+.calc{background:var(--sea);color:#fff;border-radius:22px;padding:clamp(20px,3vw,34px);margin-top:18px}
+.calc input{background:#fff;color:var(--sea);border-color:transparent}
+.calc output{display:block;font-size:46px;font-weight:700;color:var(--sky);margin-top:14px;line-height:1.1}
+</style>
+<div class="band wrap split">
+ <div>
+  <h2>Cộng tác viên nhận 20% mỗi đơn giới thiệu</h2>
+  <p>Chia sẻ mã giới thiệu trong nhóm học tập, trang cá nhân hoặc với bạn cùng lớp. Mỗi đơn hàng dùng mã của bạn được tính hoa hồng.</p>
+  <div class="calc">
+   <h3>Ước tính hoa hồng mỗi tháng</h3>
+   <div class="split3">
+    <div><label for="k-orders">Số đơn mỗi tháng</label><input id="k-orders" type="number" min="0" value="15" inputmode="numeric"></div>
+    <div><label for="k-avg">Giá trung bình (VNĐ)</label><input id="k-avg" type="number" min="0" step="10000" value="350000" inputmode="numeric"></div>
+   </div>
+   <output id="k-out" for="k-orders k-avg"></output>
+   <p class="note" style="color:#c9dcef">Phép tính minh họa với tỷ lệ 20%, không phải thu nhập cam kết.</p>
+  </div>
+ </div>
+ <form class="form" id="fAff" novalidate><div class="hp" aria-hidden="true"><label for="fAff-w">Website</label><input id="fAff-w" tabindex="-1" autocomplete="off"></div>
+  <h3>Đăng ký cộng tác viên</h3>
+  <label for="a-name">Họ và tên</label><input id="a-name" autocomplete="name">
+  <label for="a-contact">Email hoặc số Zalo</label><input id="a-contact">
+  <label for="a-channel">Bạn sẽ giới thiệu ở đâu?</label><textarea id="a-channel" rows="3" placeholder="Nhóm Facebook sinh viên, lớp học, kênh TikTok…"></textarea>
+  <label class="check" for="a-terms"><input id="a-terms" type="checkbox"> Tôi không quảng cáo tài liệu như bài để nộp thay, và không gửi tin nhắn rác.</label>
+  <div style="margin-top:20px"><button type="submit">Đăng ký và nhận mã</button></div>
+  <div class="msg" id="mAff" role="status"></div>
+ </form>
+</div>
+</section>
+
+<section id="v-ban-lai" class="view" hidden>
+<div class="band wrap split">
+ <div>
+  <h2>Bán đứt tài liệu cho chúng tôi</h2>
+  <p>Nhận tiền một lần thay vì chờ chia doanh thu. Khi đồng ý, hai bên ký văn bản chuyển nhượng quyền tài sản đối với tài liệu.</p>
+  <ol class="steps">
+   <li><b>Gửi thông tin</b>Mô tả tài liệu và vài trang xem trước.</li>
+   <li><b>Nhận báo giá</b>Dựa trên độ đầy đủ, chất lượng và độ hiếm của đề tài.</li>
+   <li><b>Ký chuyển nhượng và nhận tiền</b>Thanh toán sau khi nhận đủ file gốc.</li>
+  </ol>
+  <div class="cbox">Cần hỗ trợ? <a href="https://zalo.me/0397781131" target="_blank" rel="noopener">Zalo 0397.781.131</a> · <a href="mailto:qtgchannel@gmail.com">qtgchannel@gmail.com</a></div>
+ </div>
+ <form class="form" id="fBuy" novalidate><div class="hp" aria-hidden="true"><label for="fBuy-w">Website</label><input id="fBuy-w" tabindex="-1" autocomplete="off"></div>
+  <h3>Đề nghị bán tài liệu</h3>
+  <div class="split3">
+   <div><label for="b-name">Họ và tên</label><input id="b-name" autocomplete="name"></div>
+   <div><label for="b-contact">Email hoặc số Zalo</label><input id="b-contact"></div>
+  </div>
+  <label for="b-title">Tên đề tài</label><input id="b-title">
+  <div class="split3"><div><label for="b-cat">Ngành</label><select id="b-cat"></select></div><div><label for="b-loai">Loại tài liệu</label><select id="b-loai"></select></div></div>
+  <label for="b-desc">Mô tả nội dung và tình trạng file</label><textarea id="b-desc" rows="3"></textarea>
+  <label for="b-ask">Giá mong muốn (VNĐ, không bắt buộc)</label><input id="b-ask" type="number" min="0" step="10000" inputmode="numeric">
+  <label class="check" for="b-own"><input id="b-own" type="checkbox"> Tôi là tác giả hoặc có quyền chuyển nhượng tài liệu này.</label>
+  <div style="margin-top:20px"><button type="submit">Gửi đề nghị</button></div>
+  <div class="msg" id="mBuy" role="status"></div>
+ </form>
+</div>
+</section>
+
+<section id="v-dieu-khoan" class="view" hidden>
+<style>
+.terms{max-width:780px}
+.terms h3{margin-top:30px}
+.terms p,.terms li{max-width:68ch}
+.warn{background:color-mix(in srgb,var(--pink) 12%,transparent);border-radius:14px;padding:14px 18px}
+</style>
+<div class="band wrap terms">
+ <h2>Điều khoản sử dụng</h2>
+ <h3>Tài liệu chỉ dùng để tham khảo</h3>
+ <p>Tài liệu trên trang giúp người học hiểu cách làm bài, trình bày và lập bản vẽ. Người mua cam kết không nộp tài liệu, toàn bộ hoặc một phần, như bài làm của mình. Việc sử dụng sai mục đích có thể vi phạm quy chế của cơ sở đào tạo và người mua tự chịu trách nhiệm.</p>
+ <h3>Nguồn gốc và quyền tác giả</h3>
+ <ul>
+  <li>Mỗi tài liệu được đăng bán khi có văn bản đồng ý hoặc chuyển nhượng của tác giả.</li>
+  <li>Theo thỏa thuận với tác giả, thông tin cá nhân và tên cơ sở đào tạo có thể được ẩn khi đăng bán.</li>
+  <li>Người ký gửi cam kết mình là tác giả hoặc được ủy quyền hợp lệ.</li>
+  <li>Luận văn, khóa luận chỉ được nhận sau khi đã bảo vệ.</li>
+  <li>Bản vẽ từ dự án thực tế chỉ được đăng khi không vi phạm thỏa thuận bảo mật với công ty hoặc chủ đầu tư.</li>
+  <li>Chúng tôi không nhận làm bài thuê theo đề.</li>
+ </ul>
+ <h3>Khiếu nại và gỡ bài</h3>
+ <p>Ai cho rằng tài liệu trên trang xâm phạm quyền của mình có thể gửi yêu cầu kèm bằng chứng qua email qtgchannel@gmail.com hoặc Zalo 0397.781.131. Tài liệu bị khiếu nại sẽ được tạm ẩn trong khi xác minh.</p>
+ <h3>Hoàn tiền</h3>
+ <p>Hoàn tiền khi file lỗi không mở được hoặc nội dung khác rõ rệt với mô tả, nếu yêu cầu trong vòng 7 ngày sau khi mua.</p>
+</div>
+</section>
+
+</main>
+
+<style>
+footer{background:#001f47;color:#c9dcef;border-top:4px solid var(--pink)}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px}
+#lien-he a{color:#fff;font-weight:600}
+.zfab{position:fixed;left:16px;bottom:16px;z-index:30;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);background:#0068ff}
+.zfab:hover{background:#0052cc}
+.cbox{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;padding:14px 16px;border-radius:14px;background:var(--soft);font-size:15px}
+.cbox a{font-weight:600}
+footer b{color:#fff;display:block;margin-bottom:6px}
+footer a{display:block;text-decoration:none;padding:3px 0}
+footer a:hover{color:#fff}
+dialog{border:0;border-radius:22px;padding:0;max-width:min(640px,94vw);width:100%;background:var(--card);color:var(--ink);box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(0,20,50,.65)}
+.dlg{padding:clamp(20px,3vw,30px)}
+.dlg ul{padding-left:20px}
+.cartrow{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+.x{background:transparent;color:var(--mute);border:1.5px solid var(--line);min-height:38px;padding:0 12px}
+.x:hover{background:var(--soft)}
+.prev{height:150px;border-radius:14px;margin:12px 0;display:grid;place-items:center;color:#fff;font-weight:600;position:relative;overflow:hidden}
+.prev::after{content:"XEM TRƯỚC";position:absolute;font-size:38px;font-weight:700;opacity:.12;transform:rotate(-14deg)}
+</style>
+<footer class="band">
+ <div class="wrap">
+  <div><img src="logo.png" width="325" height="85" alt="Xưởng Đồ Án" style="height:56px;width:auto;display:block;margin-bottom:8px">Tài liệu học thuật mọi ngành, chia sẻ với sự đồng ý của tác giả.</div>
+  <div><b>Mua tài liệu</b><a href="#home">Kho tài liệu</a><a href="#dieu-khoan">Chính sách hoàn tiền</a></div>
+  <div><b>Hợp tác</b><a href="#ky-gui">Ký gửi tài liệu</a><a href="#ctv">Cộng tác viên</a><a href="#ban-lai">Bán đứt tài liệu</a></div>
+  <div id="lien-he"><b>Liên hệ</b><a href="https://zalo.me/0397781131" target="_blank" rel="noopener">Zalo: 0397.781.131</a><a href="mailto:qtgchannel@gmail.com">Email: qtgchannel@gmail.com</a><span class="note" style="color:#9fb6d0">Hỗ trợ mua tài liệu, ký gửi và hợp tác.</span></div>
+ </div>
+</footer>
+
+<a class="btn zfab" href="https://zalo.me/0397781131" target="_blank" rel="noopener" aria-label="Chat Zalo 0397.781.131">Zalo 0397.781.131</a>
+<dialog id="dItem"><div class="dlg" id="dItemBody"></div></dialog>
+<dialog id="dCart"><div class="dlg">
+ <h3>Giỏ hàng</h3>
+ <div id="cartList"></div>
+ <form id="fOrder" novalidate><div class="hp" aria-hidden="true"><label for="fOrder-w">Website</label><input id="fOrder-w" tabindex="-1" autocomplete="off"></div>
+  <div class="split3">
+   <div><label for="o-name">Họ và tên</label><input id="o-name" autocomplete="name"></div>
+   <div><label for="o-mail">Email nhận file</label><input id="o-mail" type="email" autocomplete="email"></div>
+  </div>
+  <label for="o-ref">Mã cộng tác viên (nếu có)</label><input id="o-ref">
+  <label class="check" for="o-agree"><input id="o-agree" type="checkbox"> Tôi dùng tài liệu để tham khảo, không nộp thay bài của mình.</label>
+  <p class="note">Sau khi đặt đơn, bạn chuyển khoản theo mã QR. Tài liệu được gửi qua email sau khi xác nhận thanh toán.</p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><button type="submit">Đặt đơn</button><button type="button" class="ghost" id="closeCart">Đóng</button></div>
+  <div class="msg" id="mOrder" role="status"></div>
+ </form>
+ <div id="payBox" hidden></div>
+</div></dialog>
+<script>
+{
+const C=window.XDA||{};
+const NG={CK:"Cơ khí",DD:"Điện – điện tử",XD:"Xây dựng",IT:"Công nghệ thông tin",KT:"Kinh tế – quản lý",KH:"Ngành khác"};
+const NGC={CK:"#0b4a9a",DD:"#5b3fb0",XD:"#0f6f78",IT:"#1f6fd1",KT:"#b3471a",KH:"#4a5a70"};
+const LO={DAMH:"Đồ án môn học",DATN:"Đồ án tốt nghiệp",LV:"Luận văn, khóa luận",TL:"Tiểu luận",BTL:"Bài tập lớn",BCTT:"Báo cáo thực tập",BV:"Bản vẽ kỹ sư"};
+const LOI={DAMH:0,DATN:1,LV:2,TL:3,BTL:4,BCTT:5,BV:6};
+const ICON=[
+ '<path d="M10 6h16l6 6v22H10z M26 6v6h6"/><path d="M15 18h12M15 23h12M15 28h8"/>',
+ '<path d="M4 16l16-8 16 8-16 8z"/><path d="M11 20v7c5 4 13 4 18 0v-7M36 16v9"/>',
+ '<path d="M8 8h11c2 0 3 1 3 3v23c0-2-1-3-3-3H8zM36 8H25c-2 0-3 1-3 3v23c0-2 1-3 3-3h11z"/>',
+ '<path d="M10 6h20v28H10z"/><path d="M15 13h10M15 18h10M15 23h6"/>',
+ '<rect x="7" y="9" width="26" height="22" rx="3"/><path d="M12 25l5-6 4 4 6-8"/>',
+ '<path d="M8 34V14l12-7 12 7v20M15 34V22h10v12"/>',
+ '<rect x="5" y="8" width="30" height="24" rx="2"/><circle cx="16" cy="20" r="6"/><path d="M5 20h30M27 14v12" stroke-dasharray="3 2"/>'
+];
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const vnd=n=>Number(n||0).toLocaleString("vi-VN")+" đ";
+const svg=lo=>`<svg width="42" height="42" viewBox="0 0 40 40" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" aria-hidden="true">${ICON[LOI[lo]??0]}</svg>`;
+const grad=p=>`background:linear-gradient(135deg,${NGC[p.ng]||"#4a5a70"},${(NGC[p.ng]||"#4a5a70")}cc 60%,#002a5c)`;
+const safeImg=u=>/^previews\/[A-Za-z0-9_-]+\/\d+\.jpg$/.test(u)?u:"";
+let P=[],cat="",cart=[],loaded=false;
+try{cart=JSON.parse(localStorage.getItem("xda-cart")||"[]")}catch(e){}
+const saveCart=()=>{try{localStorage.setItem("xda-cart",JSON.stringify(cart))}catch(e){}$("cartN").textContent=cart.length};
+
+/* tuỳ chọn lọc */
+$("chips").innerHTML=[`<button type="button" class="chip" data-c="" aria-pressed="true">Tất cả ngành</button>`,...Object.entries(NG).map(([k,v])=>`<button type="button" class="chip" data-c="${k}" aria-pressed="false">${v}</button>`)].join("");
+["c-cat","b-cat"].forEach(id=>$(id).innerHTML=Object.values(NG).map(c=>`<option>${c}</option>`).join(""));
+["c-loai","b-loai"].forEach(id=>$(id).innerHTML=Object.values(LO).map(c=>`<option>${c}</option>`).join(""));
+$("loai").innerHTML=`<option value="">Tất cả loại</option>`+Object.entries(LO).map(([k,v])=>`<option value="${k}">${v}</option>`).join("");
+
+function list(){
+ const q=$("q").value.trim().toLowerCase(),s=$("sort").value,lo=$("loai").value;
+ const r=P.filter(p=>(!cat||p.ng===cat)&&(!lo||p.lo===lo)&&(!q||(p.ma+" "+p.t+" "+p.f+" "+p.mt).toLowerCase().includes(q)));
+ r.sort((a,b)=>s==="az"?String(a.t).localeCompare(String(b.t),"vi"):String(b.d).localeCompare(String(a.d)));
+ return r;
+}
+const meta=p=>[p.pg?p.pg+" trang":"",p.bv?p.bv+" bản vẽ":"",p.mb?p.mb+" MB":""].filter(Boolean).join(" · ");
+const badges=p=>String(p.f||"").split(/\s+/).filter(Boolean).slice(0,5).map(x=>`<span>${esc(x)}</span>`).join("");
+function draw(){
+ const r=list();
+ $("count").textContent=P.length?r.length+" / "+P.length+" tài liệu":"";
+ $("grid").innerHTML=r.length?r.map(p=>{const im=safeImg((p.img||[])[0]);return `<article class="card"><div class="th${im?" has":""}" style="${grad(p)}">${im?`<img src="${im}" alt="" loading="lazy">`:svg(p.lo)}<span class="tag">${esc(LO[p.lo]||"")}</span></div><div class="bd"><span class="cat">${esc(NG[p.ng]||"")} · <span class="code">${esc(p.ma)}</span></span><h3>${esc(p.t)}</h3><span class="meta">${esc(meta(p))}</span><div class="badges">${badges(p)}</div><div class="row"><span class="price">${vnd(p.v)}</span><span class="acts"><button type="button" class="ghost" data-view="${esc(p.ma)}">Chi tiết</button><button type="button" data-add="${esc(p.ma)}">${cart.includes(p.ma)?"Đã thêm":"Thêm"}</button></span></div></div></article>`}).join(""):`<div class="empty">${P.length?"Không có tài liệu khớp với tìm kiếm.":loaded?"Kho tài liệu đang được cập nhật. Liên hệ Zalo "+esc(C.ZALO||"")+" để hỏi tài liệu bạn cần.":"Đang tải danh mục…"}</div>`;
+}
+fetch("data/catalog.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{
+ P=(j.tai_lieu||[]).filter(p=>p&&p.ma);loaded=true;
+ cart=cart.filter(m=>P.some(p=>p.ma===m));saveCart();draw();
+ const m=location.hash.match(/^#(XDA-[A-Z]{2}-\d+)$/);if(m)showItem(m[1]);
+}).catch(()=>{$("grid").innerHTML=`<div class="empty">Chưa tải được danh mục. Hãy tải lại trang.</div>`});
+
+$("q").addEventListener("input",draw);$("loai").addEventListener("change",draw);$("sort").addEventListener("change",draw);
+$("hq").addEventListener("keydown",e=>{if(e.key!=="Enter")return;$("q").value=$("hq").value;draw();if(location.hash!=="#list")location.hash="list";else $("list").scrollIntoView()});
+$("chips").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(!b)return;cat=b.dataset.c;$("chips").querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()});
+
+function showItem(ma){
+ const p=P.find(x=>x.ma===ma);if(!p)return;
+ const imgs=(p.img||[]).map(safeImg).filter(Boolean);
+ $("dItemBody").innerHTML=`<span class="cat">${esc(NG[p.ng]||"")} · ${esc(LO[p.lo]||"")} · <span class="code">${esc(p.ma)}</span></span><h3>${esc(p.t)}</h3>${imgs.length?`<div class="gal" id="gal">${imgs.map((u,i)=>`<img src="${u}" alt="Ảnh xem trước ${i+1}" loading="lazy">`).join("")}</div>${imgs.length>1?`<div class="galnav"><button type="button" class="x" data-g="-1" aria-label="Ảnh trước">‹</button><button type="button" class="x" data-g="1" aria-label="Ảnh sau">›</button></div>`:""}`:`<div class="prev" style="${grad(p)}">${svg(p.lo)}</div>`}${p.mt?`<p></p>`:""}<ul>${meta(p)?`<li>${esc(meta(p))}</li>`:""}${p.f?`<li>Định dạng: ${esc(p.f)}</li>`:""}<li>Mã tài liệu: ${esc(p.ma)}</li></ul><div class="row"><span class="price">${vnd(p.v)}</span><span class="acts"><button type="button" data-add="${esc(p.ma)}">Thêm vào giỏ</button><button type="button" class="ghost" id="closeItem">Đóng</button></span></div>`;
+ if(p.mt)$("dItemBody").querySelector("p").textContent=p.mt;
+ $("dItem").showModal();
+}
+document.addEventListener("click",e=>{
+ const a=e.target.closest("[data-add]"),v=e.target.closest("[data-view]"),g=e.target.closest("[data-g]");
+ if(a){const id=a.dataset.add;if(!cart.includes(id))cart.push(id);saveCart();draw();if($("dItem").open)$("dItem").close()}
+ if(v)showItem(v.dataset.view);
+ if(g){const gal=$("gal");gal.scrollBy({left:gal.clientWidth*+g.dataset.g,behavior:"smooth"})}
+ if(e.target.id==="closeItem")$("dItem").close();
+});
+$("dItem").addEventListener("keydown",e=>{const gal=$("gal");if(!gal)return;if(e.key==="ArrowRight")gal.scrollBy({left:gal.clientWidth});if(e.key==="ArrowLeft")gal.scrollBy({left:-gal.clientWidth})});
+
+function drawCart(){
+ const it=cart.map(m=>P.find(p=>p.ma===m)).filter(Boolean);
+ $("cartList").innerHTML=it.length?it.map(p=>`<div class="cartrow"><span><span class="code">${esc(p.ma)}</span><br>${esc(p.t)}</span><span style="display:flex;gap:8px;align-items:center;flex:none"><b>${vnd(p.v)}</b><button type="button" class="x" data-rm="${esc(p.ma)}" aria-label="Bỏ khỏi giỏ">Bỏ</button></span></div>`).join("")+`<div class="cartrow"><b>Tổng</b><b class="price">${vnd(it.reduce((s,p)=>s+p.v,0))}</b></div>`:`<p class="note">Giỏ hàng đang trống.</p>`;
+}
+$("cartBtn").addEventListener("click",()=>{drawCart();$("fOrder").hidden=false;$("payBox").hidden=true;$("dCart").showModal()});
+$("closeCart").addEventListener("click",()=>$("dCart").close());
+$("cartList").addEventListener("click",e=>{const b=e.target.closest("[data-rm]");if(!b)return;cart=cart.filter(i=>i!==b.dataset.rm);saveCart();drawCart();draw()});
+
+const k=()=>{$("k-out").textContent=vnd(Math.round((+$("k-orders").value||0)*(+$("k-avg").value||0)*(C.TY_LE_CTV||20)/100))+" / tháng"};
+$("k-orders").addEventListener("input",k);$("k-avg").addEventListener("input",k);k();
+
+const views=["home","ky-gui","ctv","ban-lai","dieu-khoan"];
+function route(){
+ const raw=location.hash.slice(1);
+ const v=views.includes(raw)?raw:"home";
+ views.forEach(x=>$("v-"+x).hidden=x!==v);
+ document.querySelectorAll("nav a").forEach(a=>{if(a.getAttribute("href")==="#"+v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+ if(raw==="list")$("list").scrollIntoView();else if(raw==="lien-he")$("lien-he").scrollIntoView();else if(views.includes(raw))scrollTo(0,0);
+}
+addEventListener("hashchange",()=>{route();const m=location.hash.match(/^#(XDA-[A-Z]{2}-\d+)$/);if(m)showItem(m[1])});
+
+/* gửi về máy chủ Apps Script */
+async function api(action,data,hp){
+ if(!C.APPS_SCRIPT_URL)throw new Error("Web chưa được cấu hình máy chủ nhận đơn. Vui lòng liên hệ Zalo "+(C.ZALO||""));
+ const r=await fetch(C.APPS_SCRIPT_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({action,data,website:hp||""})});
+ const j=await r.json();if(!j.ok)throw new Error(j.loi||"Gửi chưa thành công");return j;
+}
+function msg(id,ok,text){const m=$(id);m.classList.add("on");m.style.background=ok?"":"color-mix(in srgb,#d93025 14%,transparent)";m.textContent=text}
+const need=(ids,chk)=>{for(const i of ids)if(!$(i).value.trim()){$(i).focus();return false}for(const c of chk)if(!$(c).checked){$(c).focus();return false}return true};
+async function submit(form,btnTxt,fn){const b=form.querySelector("button[type=submit]");b.disabled=true;try{await fn()}finally{b.disabled=false;b.textContent=btnTxt}}
+
+$("fConsign").addEventListener("submit",e=>{e.preventDefault();if(!need(["c-name","c-contact","c-title"],["c-own","c-terms"]))return;
+ submit(e.target,"Gửi yêu cầu ký gửi",async()=>{try{await api("consign",{name:$("c-name").value,contact:$("c-contact").value,title:$("c-title").value,cat:$("c-cat").value,loai:$("c-loai").value,price:$("c-price").value,desc:$("c-desc").value,link:$("c-link").value,nda:$("c-nda").checked},$("fConsign-w").value);msg("mConsign",true,"Đã nhận yêu cầu ký gửi. Chúng tôi sẽ liên hệ trong 3 ngày làm việc.");e.target.reset()}catch(err){msg("mConsign",false,err.message)}})});
+$("fBuy").addEventListener("submit",e=>{e.preventDefault();if(!need(["b-name","b-contact","b-title"],["b-own"]))return;
+ submit(e.target,"Gửi đề nghị",async()=>{try{await api("buyout",{name:$("b-name").value,contact:$("b-contact").value,title:$("b-title").value,cat:$("b-cat").value,loai:$("b-loai").value,desc:$("b-desc").value,ask:$("b-ask").value},$("fBuy-w").value);msg("mBuy",true,"Đã nhận đề nghị. Chúng tôi sẽ gửi báo giá qua liên hệ bạn để lại.");e.target.reset()}catch(err){msg("mBuy",false,err.message)}})});
+$("fAff").addEventListener("submit",e=>{e.preventDefault();if(!need(["a-name","a-contact"],["a-terms"]))return;
+ submit(e.target,"Đăng ký và nhận mã",async()=>{try{const j=await api("affiliate",{name:$("a-name").value,contact:$("a-contact").value,channel:$("a-channel").value},$("fAff-w").value);msg("mAff",true,"Đăng ký thành công. Mã giới thiệu của bạn: "+j.ma_ctv+". Mã có hiệu lực sau khi được duyệt.");e.target.reset()}catch(err){msg("mAff",false,err.message)}})});
+$("fOrder").addEventListener("submit",e=>{e.preventDefault();if(!cart.length)return;if(!need(["o-name","o-mail"],["o-agree"]))return;
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($("o-mail").value.trim())){$("o-mail").focus();return}
+ const it=cart.map(m=>P.find(p=>p.ma===m)).filter(Boolean);
+ submit(e.target,"Đặt đơn",async()=>{try{
+  let j;
+  if(C.APPS_SCRIPT_URL){j=await api("order",{name:$("o-name").value,mail:$("o-mail").value.trim(),ref:$("o-ref").value.trim(),items:it.map(p=>({ma:p.ma,t:p.t,v:p.v}))},$("fOrder-w").value)}
+  else{const d=new Date(),z=n=>String(n).padStart(2,"0");j={ma_don:"DH"+String(d.getFullYear()).slice(2)+z(d.getMonth()+1)+z(d.getDate())+Math.floor(1000+Math.random()*9000),tong:it.reduce((s,p)=>s+p.v,0),thu_cong:true,ten:$("o-name").value.trim(),mail:$("o-mail").value.trim(),ref:$("o-ref").value.trim()}}
+  showPay(j.ma_don,j.tong,it,j);cart=[];saveCart();draw();e.target.reset();
+ }catch(err){msg("mOrder",false,err.message)}})});
+function showPay(ma,tong,it,j={}){
+ $("fOrder").hidden=true;$("cartList").innerHTML="";const box=$("payBox");box.hidden=false;
+ const ok=C.NGAN_HANG&&C.SO_TAI_KHOAN;
+ const qr=ok?`https://img.vietqr.io/image/${encodeURIComponent(C.NGAN_HANG)}-${encodeURIComponent(C.SO_TAI_KHOAN)}-compact2.png?amount=${tong}&addInfo=${encodeURIComponent(ma)}&accountName=${encodeURIComponent(C.CHU_TAI_KHOAN||"")}`:"";
+ box.innerHTML=`<p class="msg on">Đã tạo đơn <b>${esc(ma)}</b>. Vui lòng chuyển khoản đúng số tiền và nội dung bên dưới.</p><div class="qr"><div>${ok?`<img id="qrImg" src="${qr}" alt="Mã QR chuyển khoản cho đơn ${esc(ma)}">`:`<img src="qr-chuyen-khoan.png" alt="Mã QR chuyển khoản">`}</div><dl><dt>Số tiền</dt><dd>${vnd(tong)}</dd><dt>Nội dung</dt><dd>${esc(ma)}</dd>${ok?`<dt>Ngân hàng</dt><dd>${esc(C.TEN_NGAN_HANG||C.NGAN_HANG)}</dd><dt>Số tài khoản</dt><dd>${esc(C.SO_TAI_KHOAN)}</dd><dt>Chủ tài khoản</dt><dd>${esc(C.CHU_TAI_KHOAN||"")}</dd>`:`<dt>Thanh toán</dt><dd>Liên hệ Zalo ${esc(C.ZALO||"")} để nhận thông tin chuyển khoản</dd>`}<dt>Tài liệu</dt><dd>${it.map(p=>esc(p.ma)).join(", ")}</dd></dl></div>${j.thu_cong?`<div class="cbox" style="display:block"><b>Sau khi chuyển khoản:</b> nhắn Zalo <a href="https://zalo.me/${esc(C.ZALO||"")}" target="_blank" rel="noopener">${esc(C.ZALO||"")}</a> thông tin đơn bên dưới kèm ảnh chụp giao dịch để nhận file.<textarea id="ordTxt" rows="4" readonly style="margin-top:10px"></textarea><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button type="button" id="ordCopy">Sao chép thông tin đơn</button><a class="btn ghost" href="https://zalo.me/${esc(C.ZALO||"")}" target="_blank" rel="noopener">Mở Zalo</a></div></div>`:`<p class="note">Tài liệu được gửi tới email của bạn sau khi chúng tôi xác nhận đã nhận tiền, thường trong ngày.</p>`}<p class="note">Cần hỗ trợ: Zalo ${esc(C.ZALO||"")}, email ${esc(C.EMAIL||"")}.</p><button type="button" class="ghost" id="payClose">Đóng</button>`;
+ if(j.thu_cong){$("ordTxt").value="Mã đơn: "+ma+"\nTài liệu: "+it.map(p=>p.ma).join(", ")+"\nSố tiền: "+vnd(tong)+"\nHọ tên: "+(j.ten||"")+"\nEmail nhận file: "+(j.mail||"")+(j.ref?"\nMã CTV: "+j.ref:"");
+  $("ordCopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("ordTxt").value);$("ordCopy").textContent="Đã sao chép"}catch(e){$("ordTxt").select()}})}
+ $("payClose").addEventListener("click",()=>$("dCart").close());
+ const qi=$("qrImg");if(qi)qi.addEventListener("error",()=>{qi.src="qr-chuyen-khoan.png";const n=document.createElement("p");n.className="note";n.textContent="Khi quét mã này, vui lòng tự nhập số tiền và nội dung "+ma+".";qi.after(n)},{once:true});
+}
+
+/* trợ lý AI */
+if(!C.BAT_AI){$("fAsk").hidden=true;$("aiDesc").hidden=true;$("aiDescNote").hidden=true}
+$("fAsk").addEventListener("submit",async e=>{
+ e.preventDefault();const q=$("askQ").value.trim();if(!q){$("askQ").focus();return}
+ const out=$("aiOut"),btn=$("askBtn");btn.disabled=true;out.textContent="Đang tìm…";
+ try{
+  const r=await api("ai_find",{q,catalog:P.map(p=>({ma:p.ma,t:p.t,ng:NG[p.ng],lo:LO[p.lo]}))});
+  const picks=(r.goi_y||[]).map(g=>({p:P.find(p=>p.ma===g?.ma),why:String(g?.ly_do||"")})).filter(x=>x.p).slice(0,3);
+  out.textContent="";
+  if(r.loi_khuyen){const d=document.createElement("div");d.textContent=String(r.loi_khuyen);out.append(d)}
+  for(const {p,why} of picks){const d=document.createElement("div");d.className="pick";const t=document.createElement("div");const b=document.createElement("b");b.textContent=p.ma+" · "+p.t;const w=document.createElement("div");w.style.fontSize="14px";w.style.color="#c9dcef";w.textContent=why;t.append(b,w);const bt=document.createElement("button");bt.type="button";bt.textContent="Xem";bt.dataset.view=p.ma;d.append(t,bt);out.append(d)}
+  if(!picks.length&&!r.loi_khuyen)out.textContent="Chưa tìm thấy tài liệu phù hợp trong kho.";
+ }catch(err){out.textContent=err.message}
+ btn.disabled=false;
+});
+$("aiDesc").addEventListener("click",async()=>{
+ const t=$("c-title").value.trim(),n=$("aiDescNote");
+ if(!t){$("c-title").focus();n.textContent="Nhập tên đề tài trước để AI viết mô tả.";return}
+ const b=$("aiDesc");b.disabled=true;n.textContent="Đang viết…";
+ try{const r=await api("ai_desc",{title:t,cat:$("c-cat").value,loai:$("c-loai").value,note:$("c-desc").value});$("c-desc").value=r.text;n.textContent="Đã có bản nháp. Hãy sửa lại cho đúng với tài liệu thật."}
+ catch(err){n.textContent=err.message}
+ b.disabled=false;
+});
+
+saveCart();draw();route();
+}
+</script>
+</body>
+</html>
