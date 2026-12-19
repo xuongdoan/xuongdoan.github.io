@@ -3001,6 +3001,418 @@
     "previews/XDA-GT-0017/2.jpg",
     "previews/XDA-GT-0017/3.jpg"
    ]
+  },
+  {
+   "ma": "XDA-CK-0120",
+   "t": "Thiết kế quy trình công nghệ gia công càng C1",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 35,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 1.5,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng C1. Thuyết minh 35 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0120/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0122",
+   "t": "Thiết kế quy trình công nghệ gia công càng C10",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 42,
+   "bv": 3,
+   "f": ".doc .dwg",
+   "mb": 1.1,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng C10. Thuyết minh 42 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0122/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0123",
+   "t": "Thiết kế quy trình công nghệ gia công thân ba ngả H12",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 59,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.8,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công thân ba ngả H12. Thuyết minh 59 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0123/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0125",
+   "t": "Thiết kế quy trình công nghệ gia công gối đỡ trục dao",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 56,
+   "bv": 3,
+   "f": ".docx .dwg",
+   "mb": 0.7,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công gối đỡ trục dao. Thuyết minh 56 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0125/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0127",
+   "t": "Thiết kế quy trình công nghệ gia công giá đỡ H27",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 43,
+   "bv": 3,
+   "f": ".doc .dwg",
+   "mb": 0.5,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công giá đỡ H27. Thuyết minh 43 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0127/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0128",
+   "t": "Thiết kế quy trình công nghệ gia công giá đỡ",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 37,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.6,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công giá đỡ. Thuyết minh 37 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0128/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0129",
+   "t": "Thiết kế quy trình công nghệ gia công càng gạt C12",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 36,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.7,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng gạt C12. Thuyết minh 36 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0129/1.jpg",
+    "previews/XDA-CK-0129/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0131",
+   "t": "Thiết kế quy trình công nghệ gia công chi tiết dạng thân",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 36,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.8,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công chi tiết dạng thân. Thuyết minh 36 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0131/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0132",
+   "t": "Thiết kế quy trình công nghệ gia công giá đỡ H18",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 58,
+   "bv": 4,
+   "f": ".doc .dwg",
+   "mb": 1.6,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công giá đỡ H18. Thuyết minh 58 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0132/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0135",
+   "t": "Thiết kế quy trình công nghệ gia công càng gạt C9",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 39,
+   "bv": 3,
+   "f": ".doc .dwg",
+   "mb": 0.6,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng gạt C9. Thuyết minh 39 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0135/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0136",
+   "t": "Thiết kế quy trình công nghệ gia công chi tiết dạng hộp",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 51,
+   "bv": 4,
+   "f": ".doc .dwg",
+   "mb": 0.8,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công chi tiết dạng hộp. Thuyết minh 51 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0136/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0137",
+   "t": "Thiết kế quy trình công nghệ gia công gối đỡ",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 47,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 1.2,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công gối đỡ. Thuyết minh 47 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0137/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0138",
+   "t": "Thiết kế quy trình công nghệ gia công thân đồ gá",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 60,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.9,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công thân đồ gá. Thuyết minh 60 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0138/1.jpg",
+    "previews/XDA-CK-0138/2.jpg",
+    "previews/XDA-CK-0138/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0140",
+   "t": "Thiết kế quy trình công nghệ gia công chi tiết dạng vỏ",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 61,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 1.2,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công chi tiết dạng vỏ. Thuyết minh 61 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0140/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0142",
+   "t": "Thiết kế quy trình công nghệ gia công càng gạt",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 32,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.5,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng gạt. Thuyết minh 32 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0142/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0143",
+   "t": "Thiết kế quy trình công nghệ gia công thân đồ gá H21",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 44,
+   "bv": 1,
+   "f": ".docx .dwg",
+   "mb": 0.7,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công thân đồ gá H21. Thuyết minh 44 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0143/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0144",
+   "t": "Thiết kế quy trình công nghệ gia công chi tiết dạng hộp H19",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 43,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 2.0,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công chi tiết dạng hộp H19. Thuyết minh 43 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0144/1.jpg",
+    "previews/XDA-CK-0144/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0145",
+   "t": "Thiết kế quy trình công nghệ gia công càng gạt",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 40,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.8,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng gạt. Thuyết minh 40 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0145/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0147",
+   "t": "Thiết kế quy trình công nghệ gia công thân ba ngả",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 33,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.6,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công thân ba ngả. Thuyết minh 33 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0147/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0148",
+   "t": "Thiết kế quy trình công nghệ gia công giá đỡ",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 39,
+   "bv": 4,
+   "f": ".docx .dwg",
+   "mb": 0.3,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công giá đỡ. Thuyết minh 39 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0148/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0150",
+   "t": "Thiết kế quy trình công nghệ gia công giá đỡ H7",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 34,
+   "bv": 4,
+   "f": ".doc .dwg",
+   "mb": 0.7,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công giá đỡ H7. Thuyết minh 34 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0150/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0153",
+   "t": "Thiết kế quy trình công nghệ gia công chi tiết dạng hộp H5",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 74,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 0.9,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công chi tiết dạng hộp H5. Thuyết minh 74 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0153/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0154",
+   "t": "Thiết kế quy trình công nghệ gia công đòn quay gạt số",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 46,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 0.8,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công đòn quay gạt số. Thuyết minh 46 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0154/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0155",
+   "t": "Thiết kế quy trình công nghệ gia công thân đồ gá H32",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 72,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 1.2,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công thân đồ gá H32. Thuyết minh 72 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0155/1.jpg"
+   ]
   }
  ]
 }
