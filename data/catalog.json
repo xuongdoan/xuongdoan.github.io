@@ -2759,6 +2759,155 @@
    "img": [
     "previews/XDA-GT-0004/1.jpg"
    ]
+  },
+  {
+   "ma": "XDA-GT-0005",
+   "t": "Giáo trình Siemens NX10 – thiết kế cơ bản",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 0,
+   "pg": 74,
+   "bv": 0,
+   "f": ".pdf",
+   "mb": 6.8,
+   "d": "2026-12-19",
+   "mt": "Giáo trình NX10 của tác giả Nguyễn Phước Hải: giao diện, sketch, dựng mô hình 3D, lắp ráp và xuất bản vẽ. Nguồn: Trung tâm Advance CAD (advancecad.edu.vn), tài liệu được nơi biên soạn phát miễn phí. Xưởng Đồ Án chia sẻ lại miễn phí, giữ nguyên tên tác giả.",
+   "img": [
+    "previews/XDA-GT-0005/1.jpg",
+    "previews/XDA-GT-0005/2.jpg",
+    "previews/XDA-GT-0005/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-GT-0006",
+   "t": "Giáo trình Siemens NX 11.0 – Sketch, 3D Modelling, Assembly, Drawing",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 0,
+   "pg": 0,
+   "bv": 0,
+   "f": ".pdf",
+   "mb": 15.6,
+   "d": "2026-12-19",
+   "mt": "Giáo trình NX 11.0 do Ks Nguyễn Văn Phương biên soạn: thiết lập ban đầu, sketch, dựng hình 3D, lắp ráp và xuất bản vẽ. Nguồn: Trung tâm Advance CAD (advancecad.edu.vn), tài liệu được nơi biên soạn phát miễn phí. Xưởng Đồ Án chia sẻ lại miễn phí, giữ nguyên tên tác giả.",
+   "img": [
+    "previews/XDA-GT-0006/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-GT-0007",
+   "t": "Hướng dẫn thiết kế khuôn dập tấm với NX",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 0,
+   "pg": 23,
+   "bv": 0,
+   "f": ".pdf",
+   "mb": 1.1,
+   "d": "2026-12-19",
+   "mt": "Khai báo thông số sản phẩm dập tấm và thiết kế khuôn dập trên NX. Nguồn: Trung tâm Advance CAD (advancecad.edu.vn), tài liệu được nơi biên soạn phát miễn phí. Xưởng Đồ Án chia sẻ lại miễn phí, giữ nguyên tên tác giả.",
+   "img": [
+    "previews/XDA-GT-0007/1.jpg",
+    "previews/XDA-GT-0007/2.jpg",
+    "previews/XDA-GT-0007/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-GT-0008",
+   "t": "Gia công bằng robot với NX CAM 10.0",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 0,
+   "pg": 16,
+   "bv": 0,
+   "f": ".pdf",
+   "mb": 1.3,
+   "d": "2026-12-19",
+   "mt": "Mô phỏng gia công phay, đánh bóng bằng robot trong NX CAM, bản dịch tài liệu của hãng do Nguyễn Phước Hải thực hiện. Nguồn: Trung tâm Advance CAD (advancecad.edu.vn), tài liệu được nơi biên soạn phát miễn phí. Xưởng Đồ Án chia sẻ lại miễn phí, giữ nguyên tên tác giả.",
+   "img": [
+    "previews/XDA-GT-0008/1.jpg",
+    "previews/XDA-GT-0008/2.jpg",
+    "previews/XDA-GT-0008/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-GT-0009",
+   "t": "Giáo trình phân tích CAE với NX11",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 0,
+   "pg": 28,
+   "bv": 0,
+   "f": ".pdf",
+   "mb": 1.6,
+   "d": "2026-12-19",
+   "mt": "Phân tích bền CAE trong NX11: tạo lưới, gán vật liệu, đặt tải, điều kiện biên và đọc kết quả. Nguồn: Trung tâm Advance CAD (advancecad.edu.vn), tài liệu được nơi biên soạn phát miễn phí. Xưởng Đồ Án chia sẻ lại miễn phí, giữ nguyên tên tác giả.",
+   "img": [
+    "previews/XDA-GT-0009/1.jpg",
+    "previews/XDA-GT-0009/2.jpg",
+    "previews/XDA-GT-0009/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-GT-0010",
+   "t": "Giáo trình gia công Siemens NX (NX CAM)",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 0,
+   "pg": 52,
+   "bv": 0,
+   "f": ".pdf",
+   "mb": 3.0,
+   "d": "2026-12-19",
+   "mt": "Lập trình gia công phay trên NX CAM: tạo phôi, dao, đường chạy dao và mô phỏng. Nguồn: Trung tâm Advance CAD (advancecad.edu.vn), tài liệu được nơi biên soạn phát miễn phí. Xưởng Đồ Án chia sẻ lại miễn phí, giữ nguyên tên tác giả.",
+   "img": [
+    "previews/XDA-GT-0010/1.jpg",
+    "previews/XDA-GT-0010/2.jpg",
+    "previews/XDA-GT-0010/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-GT-0011",
+   "t": "Giáo trình học thiết kế phần mềm NX – lệnh 2D, 3D và Surface",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 0,
+   "pg": 100,
+   "bv": 0,
+   "f": ".pdf",
+   "mb": 9.6,
+   "d": "2026-12-19",
+   "mt": "Hướng dẫn cài đặt, giao diện và cách dùng các lệnh 2D, 3D, Surface trong NX. Nguồn: Câu lạc bộ NX, tài liệu phát miễn phí; Xưởng Đồ Án chia sẻ lại miễn phí.",
+   "img": [
+    "previews/XDA-GT-0011/1.jpg",
+    "previews/XDA-GT-0011/2.jpg",
+    "previews/XDA-GT-0011/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-GT-0012",
+   "t": "File mẫu khung bản vẽ AutoCAD theo tiêu chuẩn Việt Nam",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 0,
+   "pg": 0,
+   "bv": 0,
+   "f": ".dwg",
+   "mb": 0.1,
+   "d": "2026-12-19",
+   "mt": "File mẫu AutoCAD gồm khung tên và trang bìa hồ sơ thiết kế theo tiêu chuẩn Việt Nam, dùng sẵn cho bản vẽ kỹ thuật. Chia sẻ miễn phí.",
+   "img": [
+    "previews/XDA-GT-0012/1.jpg",
+    "previews/XDA-GT-0012/2.jpg"
+   ]
   }
  ]
 }
