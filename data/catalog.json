@@ -1059,524 +1059,6 @@
    "mon": "CNCTM"
   },
   {
-   "ma": "XDA-CTM-0001",
-   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp đồng trục",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 62,
-   "bv": 3,
-   "f": ".doc .dwg",
-   "mb": 1.9,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp đồng trục. Thuyết minh 62 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0001/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0002",
-   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc trục vít",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 46,
-   "bv": 5,
-   "f": ".doc .dwg",
-   "mb": 1.3,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc trục vít. Thuyết minh 46 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0002/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0003",
-   "t": "Thiết kế hệ dẫn động xích tải – hộp giảm tốc bánh răng trụ 2 cấp khai triển",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 59,
-   "bv": 7,
-   "f": ".doc .dwg",
-   "mb": 1.1,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động xích tải dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển. Thuyết minh 59 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0003/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0004",
-   "t": "Thiết kế hệ dẫn động xích tải – hộp giảm tốc bánh răng trụ 2 cấp khai triển",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 70,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 1.4,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động xích tải dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển. Thuyết minh 70 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0004/1.jpg",
-    "previews/XDA-CTM-0004/2.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0005",
-   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng côn – trụ 2 cấp",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 71,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 2.4,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng côn – trụ 2 cấp. Thuyết minh 71 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0005/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0006",
-   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc bánh răng trụ 2 cấp đồng trục",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 39,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 1.4,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc bánh răng trụ 2 cấp đồng trục. Thuyết minh 39 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0006/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0007",
-   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 61,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 1.5,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp. Thuyết minh 61 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0007/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0008",
-   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc trục vít",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 60,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 1.5,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc trục vít. Thuyết minh 60 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0008/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0009",
-   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc bánh răng trụ 2 cấp khai triển",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 46,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 2.6,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển. Thuyết minh 46 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0009/1.jpg",
-    "previews/XDA-CTM-0009/2.jpg",
-    "previews/XDA-CTM-0009/3.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0010",
-   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp khai triển",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 45,
-   "bv": 6,
-   "f": ".doc .dwg",
-   "mb": 1.8,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển. Thuyết minh 45 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0010/1.jpg",
-    "previews/XDA-CTM-0010/2.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0011",
-   "t": "Thiết kế hệ dẫn động tời kéo – hộp giảm tốc bánh răng trụ 2 cấp khai triển",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 47,
-   "bv": 1,
-   "f": ".doc .dwg",
-   "mb": 1.9,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động tời kéo dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển. Thuyết minh 47 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0011/1.jpg",
-    "previews/XDA-CTM-0011/2.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0012",
-   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp đồng trục",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 61,
-   "bv": 3,
-   "f": ".doc .dwg",
-   "mb": 1.7,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp đồng trục. Thuyết minh 61 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0012/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0013",
-   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc bánh răng trụ 2 cấp",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 67,
-   "bv": 1,
-   "f": ".doc .dwg",
-   "mb": 1.6,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc bánh răng trụ 2 cấp. Thuyết minh 67 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0013/1.jpg",
-    "previews/XDA-CTM-0013/2.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0014",
-   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc bánh răng trụ 2 cấp phân đôi cấp chậm",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 79,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 2.4,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc bánh răng trụ 2 cấp phân đôi cấp chậm. Thuyết minh 79 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0014/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0015",
-   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc bánh răng trụ 2 cấp",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 64,
-   "bv": 6,
-   "f": ".doc .dwg",
-   "mb": 1.9,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc bánh răng trụ 2 cấp. Thuyết minh 64 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0015/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0016",
-   "t": "Thiết kế hệ dẫn động xích tải – hộp giảm tốc bánh răng trụ 2 cấp",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 48,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 1.2,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động xích tải dùng hộp giảm tốc bánh răng trụ 2 cấp. Thuyết minh 48 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0016/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0017",
-   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc trục vít",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 81,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 1.4,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc trục vít. Thuyết minh 81 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0017/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0018",
-   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp phân đôi cấp nhanh",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 67,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 1.6,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp phân đôi cấp nhanh. Thuyết minh 67 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0018/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0019",
-   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp phân đôi cấp nhanh",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 48,
-   "bv": 5,
-   "f": ".doc .dwg",
-   "mb": 1.2,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp phân đôi cấp nhanh. Thuyết minh 48 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0019/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0020",
-   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc trục vít – bánh răng 2 cấp",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 48,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 1.1,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc trục vít – bánh răng 2 cấp. Thuyết minh 48 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0020/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0021",
-   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc bánh răng trụ 2 cấp khai triển phân đôi cấp chậm",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 48,
-   "bv": 1,
-   "f": ".doc .dwg",
-   "mb": 1.9,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển phân đôi cấp chậm. Thuyết minh 48 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0021/1.jpg",
-    "previews/XDA-CTM-0021/2.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0022",
-   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc bánh răng côn – trụ 2 cấp",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 51,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 2.3,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc bánh răng côn – trụ 2 cấp. Thuyết minh 51 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0022/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0023",
-   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp khai triển",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 44,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 1.5,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển. Thuyết minh 44 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0023/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0024",
-   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp phân đôi",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 49,
-   "bv": 1,
-   "f": ".doc .dwg",
-   "mb": 1.8,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp phân đôi. Thuyết minh 49 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0024/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0025",
-   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 70,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 0.9,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp. Thuyết minh 70 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0025/1.jpg",
-    "previews/XDA-CTM-0025/2.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0026",
-   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp phân đôi cấp nhanh",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 36,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 1.1,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp phân đôi cấp nhanh. Thuyết minh 36 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0026/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0027",
-   "t": "Thiết kế hệ dẫn động xích tải – hộp giảm tốc bánh răng trụ 2 cấp khai triển",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 38,
-   "bv": 7,
-   "f": ".doc .dwg",
-   "mb": 0.8,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động xích tải dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển. Thuyết minh 38 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0027/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0028",
-   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng – trục vít",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 50,
-   "bv": 7,
-   "f": ".doc .dwg",
-   "mb": 0.7,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng – trục vít. Thuyết minh 50 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0028/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0029",
-   "t": "Thiết kế hệ dẫn động tời kéo – hộp giảm tốc bánh răng trụ 2 cấp khai triển",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 62,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 1.8,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động tời kéo dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển. Thuyết minh 62 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0029/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CTM-0030",
-   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng côn – trụ 2 cấp",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CTM",
-   "v": 350000,
-   "pg": 26,
-   "bv": 3,
-   "f": ".doc .dwg",
-   "mb": 0.8,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng côn – trụ 2 cấp. Thuyết minh 26 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CTM-0030/1.jpg"
-   ]
-  },
-  {
    "ma": "XDA-CK-0065",
    "t": "Đề đồ án Công nghệ chế tạo máy – bản vẽ chi tiết đòn quay gạt số C1",
    "ng": "CK",
@@ -2516,6 +1998,971 @@
    ]
   },
   {
+   "ma": "XDA-CK-0120",
+   "t": "Thiết kế quy trình công nghệ gia công càng C1",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 35,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 1.5,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng C1. Thuyết minh 35 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0120/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0122",
+   "t": "Thiết kế quy trình công nghệ gia công càng C10",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 42,
+   "bv": 3,
+   "f": ".doc .dwg",
+   "mb": 1.1,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng C10. Thuyết minh 42 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0122/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0123",
+   "t": "Thiết kế quy trình công nghệ gia công thân ba ngả H12",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 59,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.8,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công thân ba ngả H12. Thuyết minh 59 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0123/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0125",
+   "t": "Thiết kế quy trình công nghệ gia công gối đỡ trục dao",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 56,
+   "bv": 3,
+   "f": ".docx .dwg",
+   "mb": 0.7,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công gối đỡ trục dao. Thuyết minh 56 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0125/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0127",
+   "t": "Thiết kế quy trình công nghệ gia công giá đỡ H27",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 43,
+   "bv": 3,
+   "f": ".doc .dwg",
+   "mb": 0.5,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công giá đỡ H27. Thuyết minh 43 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0127/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0128",
+   "t": "Thiết kế quy trình công nghệ gia công giá đỡ",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 37,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.6,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công giá đỡ. Thuyết minh 37 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0128/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0129",
+   "t": "Thiết kế quy trình công nghệ gia công càng gạt C12",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 36,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.7,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng gạt C12. Thuyết minh 36 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0129/1.jpg",
+    "previews/XDA-CK-0129/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0131",
+   "t": "Thiết kế quy trình công nghệ gia công chi tiết dạng thân",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 36,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.8,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công chi tiết dạng thân. Thuyết minh 36 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0131/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0132",
+   "t": "Thiết kế quy trình công nghệ gia công giá đỡ H18",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 58,
+   "bv": 4,
+   "f": ".doc .dwg",
+   "mb": 1.6,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công giá đỡ H18. Thuyết minh 58 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0132/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0135",
+   "t": "Thiết kế quy trình công nghệ gia công càng gạt C9",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 39,
+   "bv": 3,
+   "f": ".doc .dwg",
+   "mb": 0.6,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng gạt C9. Thuyết minh 39 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0135/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0136",
+   "t": "Thiết kế quy trình công nghệ gia công chi tiết dạng hộp",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 51,
+   "bv": 4,
+   "f": ".doc .dwg",
+   "mb": 0.8,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công chi tiết dạng hộp. Thuyết minh 51 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0136/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0137",
+   "t": "Thiết kế quy trình công nghệ gia công gối đỡ",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 47,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 1.2,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công gối đỡ. Thuyết minh 47 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0137/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0138",
+   "t": "Thiết kế quy trình công nghệ gia công thân đồ gá",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 60,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.9,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công thân đồ gá. Thuyết minh 60 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0138/1.jpg",
+    "previews/XDA-CK-0138/2.jpg",
+    "previews/XDA-CK-0138/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0139",
+   "t": "Thiết kế quy trình công nghệ gia công gối đỡ",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 45,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 1.1,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công gối đỡ. Thuyết minh 45 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0139/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0140",
+   "t": "Thiết kế quy trình công nghệ gia công chi tiết dạng vỏ",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 61,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 1.2,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công chi tiết dạng vỏ. Thuyết minh 61 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0140/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0142",
+   "t": "Thiết kế quy trình công nghệ gia công càng gạt",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 32,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.5,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng gạt. Thuyết minh 32 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0142/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0143",
+   "t": "Thiết kế quy trình công nghệ gia công thân đồ gá H21",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 44,
+   "bv": 1,
+   "f": ".docx .dwg",
+   "mb": 0.7,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công thân đồ gá H21. Thuyết minh 44 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0143/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0144",
+   "t": "Thiết kế quy trình công nghệ gia công chi tiết dạng hộp H19",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 43,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 2.0,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công chi tiết dạng hộp H19. Thuyết minh 43 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0144/1.jpg",
+    "previews/XDA-CK-0144/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0145",
+   "t": "Thiết kế quy trình công nghệ gia công càng gạt",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 40,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.8,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng gạt. Thuyết minh 40 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0145/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0147",
+   "t": "Thiết kế quy trình công nghệ gia công thân ba ngả",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 33,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.6,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công thân ba ngả. Thuyết minh 33 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0147/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0148",
+   "t": "Thiết kế quy trình công nghệ gia công giá đỡ",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 39,
+   "bv": 4,
+   "f": ".docx .dwg",
+   "mb": 0.3,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công giá đỡ. Thuyết minh 39 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0148/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0150",
+   "t": "Thiết kế quy trình công nghệ gia công giá đỡ H7",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 34,
+   "bv": 4,
+   "f": ".doc .dwg",
+   "mb": 0.7,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công giá đỡ H7. Thuyết minh 34 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0150/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0152",
+   "t": "Thiết kế quy trình công nghệ gia công càng C10",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 0,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 1.4,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng C10. Thuyết minh gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0152/1.jpg",
+    "previews/XDA-CK-0152/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0153",
+   "t": "Thiết kế quy trình công nghệ gia công chi tiết dạng hộp H5",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 74,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 0.9,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công chi tiết dạng hộp H5. Thuyết minh 74 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0153/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0154",
+   "t": "Thiết kế quy trình công nghệ gia công đòn quay gạt số",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 46,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 0.8,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công đòn quay gạt số. Thuyết minh 46 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0154/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0155",
+   "t": "Thiết kế quy trình công nghệ gia công thân đồ gá H32",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 72,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 1.2,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công thân đồ gá H32. Thuyết minh 72 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CK-0155/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0001",
+   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp đồng trục",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 62,
+   "bv": 3,
+   "f": ".doc .dwg",
+   "mb": 1.9,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp đồng trục. Thuyết minh 62 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0001/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0002",
+   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc trục vít",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 46,
+   "bv": 5,
+   "f": ".doc .dwg",
+   "mb": 1.3,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc trục vít. Thuyết minh 46 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0002/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0003",
+   "t": "Thiết kế hệ dẫn động xích tải – hộp giảm tốc bánh răng trụ 2 cấp khai triển",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 59,
+   "bv": 7,
+   "f": ".doc .dwg",
+   "mb": 1.1,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động xích tải dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển. Thuyết minh 59 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0003/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0004",
+   "t": "Thiết kế hệ dẫn động xích tải – hộp giảm tốc bánh răng trụ 2 cấp khai triển",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 70,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 1.4,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động xích tải dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển. Thuyết minh 70 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0004/1.jpg",
+    "previews/XDA-CTM-0004/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0005",
+   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng côn – trụ 2 cấp",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 71,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 2.4,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng côn – trụ 2 cấp. Thuyết minh 71 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0005/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0006",
+   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc bánh răng trụ 2 cấp đồng trục",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 39,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 1.4,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc bánh răng trụ 2 cấp đồng trục. Thuyết minh 39 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0006/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0007",
+   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 61,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 1.5,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp. Thuyết minh 61 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0007/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0008",
+   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc trục vít",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 60,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 1.5,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc trục vít. Thuyết minh 60 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0008/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0009",
+   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc bánh răng trụ 2 cấp khai triển",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 46,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 2.6,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển. Thuyết minh 46 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0009/1.jpg",
+    "previews/XDA-CTM-0009/2.jpg",
+    "previews/XDA-CTM-0009/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0010",
+   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp khai triển",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 45,
+   "bv": 6,
+   "f": ".doc .dwg",
+   "mb": 1.8,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển. Thuyết minh 45 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0010/1.jpg",
+    "previews/XDA-CTM-0010/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0011",
+   "t": "Thiết kế hệ dẫn động tời kéo – hộp giảm tốc bánh răng trụ 2 cấp khai triển",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 47,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 1.9,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động tời kéo dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển. Thuyết minh 47 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0011/1.jpg",
+    "previews/XDA-CTM-0011/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0012",
+   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp đồng trục",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 61,
+   "bv": 3,
+   "f": ".doc .dwg",
+   "mb": 1.7,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp đồng trục. Thuyết minh 61 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0012/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0013",
+   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc bánh răng trụ 2 cấp",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 67,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 1.6,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc bánh răng trụ 2 cấp. Thuyết minh 67 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0013/1.jpg",
+    "previews/XDA-CTM-0013/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0014",
+   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc bánh răng trụ 2 cấp phân đôi cấp chậm",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 79,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 2.4,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc bánh răng trụ 2 cấp phân đôi cấp chậm. Thuyết minh 79 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0014/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0015",
+   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc bánh răng trụ 2 cấp",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 64,
+   "bv": 6,
+   "f": ".doc .dwg",
+   "mb": 1.9,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc bánh răng trụ 2 cấp. Thuyết minh 64 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0015/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0016",
+   "t": "Thiết kế hệ dẫn động xích tải – hộp giảm tốc bánh răng trụ 2 cấp",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 48,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 1.2,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động xích tải dùng hộp giảm tốc bánh răng trụ 2 cấp. Thuyết minh 48 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0016/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0017",
+   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc trục vít",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 81,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 1.4,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc trục vít. Thuyết minh 81 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0017/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0018",
+   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp phân đôi cấp nhanh",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 67,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 1.6,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp phân đôi cấp nhanh. Thuyết minh 67 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0018/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0019",
+   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp phân đôi cấp nhanh",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 48,
+   "bv": 5,
+   "f": ".doc .dwg",
+   "mb": 1.2,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp phân đôi cấp nhanh. Thuyết minh 48 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0019/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0020",
+   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc trục vít – bánh răng 2 cấp",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 48,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 1.1,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc trục vít – bánh răng 2 cấp. Thuyết minh 48 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0020/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0021",
+   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc bánh răng trụ 2 cấp khai triển phân đôi cấp chậm",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 48,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 1.9,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển phân đôi cấp chậm. Thuyết minh 48 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0021/1.jpg",
+    "previews/XDA-CTM-0021/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0022",
+   "t": "Thiết kế hệ dẫn động cơ khí – hộp giảm tốc bánh răng côn – trụ 2 cấp",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 51,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 2.3,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động cơ khí dùng hộp giảm tốc bánh răng côn – trụ 2 cấp. Thuyết minh 51 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0022/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0023",
+   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp khai triển",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 44,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 1.5,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển. Thuyết minh 44 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0023/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0024",
+   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp phân đôi",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 49,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 1.8,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp phân đôi. Thuyết minh 49 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0024/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0025",
+   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 70,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 0.9,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp. Thuyết minh 70 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0025/1.jpg",
+    "previews/XDA-CTM-0025/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0026",
+   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng trụ 2 cấp phân đôi cấp nhanh",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 36,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 1.1,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng trụ 2 cấp phân đôi cấp nhanh. Thuyết minh 36 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0026/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0027",
+   "t": "Thiết kế hệ dẫn động xích tải – hộp giảm tốc bánh răng trụ 2 cấp khai triển",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 38,
+   "bv": 7,
+   "f": ".doc .dwg",
+   "mb": 0.8,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động xích tải dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển. Thuyết minh 38 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0027/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0028",
+   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng – trục vít",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 50,
+   "bv": 7,
+   "f": ".doc .dwg",
+   "mb": 0.7,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng – trục vít. Thuyết minh 50 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0028/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0029",
+   "t": "Thiết kế hệ dẫn động tời kéo – hộp giảm tốc bánh răng trụ 2 cấp khai triển",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 62,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 1.8,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động tời kéo dùng hộp giảm tốc bánh răng trụ 2 cấp khai triển. Thuyết minh 62 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0029/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CTM-0030",
+   "t": "Thiết kế hệ dẫn động băng tải – hộp giảm tốc bánh răng côn – trụ 2 cấp",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CTM",
+   "v": 350000,
+   "pg": 26,
+   "bv": 3,
+   "f": ".doc .dwg",
+   "mb": 0.8,
+   "d": "2026-12-19",
+   "mt": "Đồ án môn học Chi tiết máy: thiết kế hệ dẫn động băng tải dùng hộp giảm tốc bánh răng côn – trụ 2 cấp. Thuyết minh 26 trang gồm chọn động cơ và phân phối tỉ số truyền, tính bộ truyền ngoài và các bộ truyền trong hộp, tính trục, chọn ổ lăn, then, khớp nối, thiết kế vỏ hộp và bôi trơn. Kèm bản vẽ lắp hộp giảm tốc và bản vẽ chi tiết AutoCAD (.dwg).",
+   "img": [
+    "previews/XDA-CTM-0030/1.jpg"
+   ]
+  },
+  {
    "ma": "XDA-DATN-0001",
    "t": "Nghiên cứu tính toán, thiết kế máy ép cơ khí dùng cơ cấu vít me để ép chi tiết nhỏ",
    "ng": "CK",
@@ -2666,24 +3113,6 @@
    "img": [
     "previews/XDA-DATN-0008/1.jpg",
     "previews/XDA-DATN-0008/2.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-MCC-0001",
-   "t": "Thiết kế máy tiện ren vít vạn năng (tham khảo máy 1K62)",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "MCC",
-   "v": 350000,
-   "pg": 100,
-   "bv": 0,
-   "f": ".doc .dwg",
-   "mb": 4.1,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Máy công cụ. Thuyết minh 100 trang và bản vẽ AutoCAD khai triển hộp tốc độ, hộp chạy dao, đồ thị vòng quay máy tiện ren vít vạn năng.",
-   "img": [
-    "previews/XDA-MCC-0001/1.jpg",
-    "previews/XDA-MCC-0001/2.jpg"
    ]
   },
   {
@@ -3003,415 +3432,21 @@
    ]
   },
   {
-   "ma": "XDA-CK-0120",
-   "t": "Thiết kế quy trình công nghệ gia công càng C1",
+   "ma": "XDA-MCC-0001",
+   "t": "Thiết kế máy tiện ren vít vạn năng (tham khảo máy 1K62)",
    "ng": "CK",
    "lo": "DAMH",
-   "mon": "CNCTM",
+   "mon": "MCC",
    "v": 350000,
-   "pg": 35,
-   "bv": 1,
+   "pg": 100,
+   "bv": 0,
    "f": ".doc .dwg",
-   "mb": 1.5,
+   "mb": 4.1,
    "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng C1. Thuyết minh 35 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
+   "mt": "Đồ án môn học Máy công cụ. Thuyết minh 100 trang và bản vẽ AutoCAD khai triển hộp tốc độ, hộp chạy dao, đồ thị vòng quay máy tiện ren vít vạn năng.",
    "img": [
-    "previews/XDA-CK-0120/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0122",
-   "t": "Thiết kế quy trình công nghệ gia công càng C10",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 42,
-   "bv": 3,
-   "f": ".doc .dwg",
-   "mb": 1.1,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng C10. Thuyết minh 42 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0122/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0123",
-   "t": "Thiết kế quy trình công nghệ gia công thân ba ngả H12",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 59,
-   "bv": 1,
-   "f": ".doc .dwg",
-   "mb": 0.8,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công thân ba ngả H12. Thuyết minh 59 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0123/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0125",
-   "t": "Thiết kế quy trình công nghệ gia công gối đỡ trục dao",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 56,
-   "bv": 3,
-   "f": ".docx .dwg",
-   "mb": 0.7,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công gối đỡ trục dao. Thuyết minh 56 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0125/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0127",
-   "t": "Thiết kế quy trình công nghệ gia công giá đỡ H27",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 43,
-   "bv": 3,
-   "f": ".doc .dwg",
-   "mb": 0.5,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công giá đỡ H27. Thuyết minh 43 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0127/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0128",
-   "t": "Thiết kế quy trình công nghệ gia công giá đỡ",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 37,
-   "bv": 1,
-   "f": ".doc .dwg",
-   "mb": 0.6,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công giá đỡ. Thuyết minh 37 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0128/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0129",
-   "t": "Thiết kế quy trình công nghệ gia công càng gạt C12",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 36,
-   "bv": 1,
-   "f": ".doc .dwg",
-   "mb": 0.7,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng gạt C12. Thuyết minh 36 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0129/1.jpg",
-    "previews/XDA-CK-0129/2.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0131",
-   "t": "Thiết kế quy trình công nghệ gia công chi tiết dạng thân",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 36,
-   "bv": 1,
-   "f": ".doc .dwg",
-   "mb": 0.8,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công chi tiết dạng thân. Thuyết minh 36 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0131/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0132",
-   "t": "Thiết kế quy trình công nghệ gia công giá đỡ H18",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 58,
-   "bv": 4,
-   "f": ".doc .dwg",
-   "mb": 1.6,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công giá đỡ H18. Thuyết minh 58 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0132/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0135",
-   "t": "Thiết kế quy trình công nghệ gia công càng gạt C9",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 39,
-   "bv": 3,
-   "f": ".doc .dwg",
-   "mb": 0.6,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng gạt C9. Thuyết minh 39 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0135/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0136",
-   "t": "Thiết kế quy trình công nghệ gia công chi tiết dạng hộp",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 51,
-   "bv": 4,
-   "f": ".doc .dwg",
-   "mb": 0.8,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công chi tiết dạng hộp. Thuyết minh 51 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0136/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0137",
-   "t": "Thiết kế quy trình công nghệ gia công gối đỡ",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 47,
-   "bv": 1,
-   "f": ".doc .dwg",
-   "mb": 1.2,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công gối đỡ. Thuyết minh 47 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0137/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0138",
-   "t": "Thiết kế quy trình công nghệ gia công thân đồ gá",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 60,
-   "bv": 1,
-   "f": ".doc .dwg",
-   "mb": 0.9,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công thân đồ gá. Thuyết minh 60 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0138/1.jpg",
-    "previews/XDA-CK-0138/2.jpg",
-    "previews/XDA-CK-0138/3.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0140",
-   "t": "Thiết kế quy trình công nghệ gia công chi tiết dạng vỏ",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 61,
-   "bv": 1,
-   "f": ".doc .dwg",
-   "mb": 1.2,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công chi tiết dạng vỏ. Thuyết minh 61 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0140/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0142",
-   "t": "Thiết kế quy trình công nghệ gia công càng gạt",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 32,
-   "bv": 1,
-   "f": ".doc .dwg",
-   "mb": 0.5,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng gạt. Thuyết minh 32 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0142/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0143",
-   "t": "Thiết kế quy trình công nghệ gia công thân đồ gá H21",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 44,
-   "bv": 1,
-   "f": ".docx .dwg",
-   "mb": 0.7,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công thân đồ gá H21. Thuyết minh 44 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0143/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0144",
-   "t": "Thiết kế quy trình công nghệ gia công chi tiết dạng hộp H19",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 43,
-   "bv": 1,
-   "f": ".doc .dwg",
-   "mb": 2.0,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công chi tiết dạng hộp H19. Thuyết minh 43 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0144/1.jpg",
-    "previews/XDA-CK-0144/2.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0145",
-   "t": "Thiết kế quy trình công nghệ gia công càng gạt",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 40,
-   "bv": 1,
-   "f": ".doc .dwg",
-   "mb": 0.8,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công càng gạt. Thuyết minh 40 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0145/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0147",
-   "t": "Thiết kế quy trình công nghệ gia công thân ba ngả",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 33,
-   "bv": 1,
-   "f": ".doc .dwg",
-   "mb": 0.6,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công thân ba ngả. Thuyết minh 33 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0147/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0148",
-   "t": "Thiết kế quy trình công nghệ gia công giá đỡ",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 39,
-   "bv": 4,
-   "f": ".docx .dwg",
-   "mb": 0.3,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công giá đỡ. Thuyết minh 39 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0148/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0150",
-   "t": "Thiết kế quy trình công nghệ gia công giá đỡ H7",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 34,
-   "bv": 4,
-   "f": ".doc .dwg",
-   "mb": 0.7,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công giá đỡ H7. Thuyết minh 34 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0150/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0153",
-   "t": "Thiết kế quy trình công nghệ gia công chi tiết dạng hộp H5",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 74,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 0.9,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công chi tiết dạng hộp H5. Thuyết minh 74 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0153/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0154",
-   "t": "Thiết kế quy trình công nghệ gia công đòn quay gạt số",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 46,
-   "bv": 2,
-   "f": ".doc .dwg",
-   "mb": 0.8,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công đòn quay gạt số. Thuyết minh 46 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0154/1.jpg"
-   ]
-  },
-  {
-   "ma": "XDA-CK-0155",
-   "t": "Thiết kế quy trình công nghệ gia công thân đồ gá H32",
-   "ng": "CK",
-   "lo": "DAMH",
-   "mon": "CNCTM",
-   "v": 350000,
-   "pg": 72,
-   "bv": 1,
-   "f": ".doc .dwg",
-   "mb": 1.2,
-   "d": "2026-12-19",
-   "mt": "Đồ án môn học Công nghệ chế tạo máy: thiết kế quy trình công nghệ gia công thân đồ gá H32. Thuyết minh 72 trang gồm phân tích chi tiết, chọn phôi, lập quy trình công nghệ, tính lượng dư, chế độ cắt và thiết kế đồ gá. Kèm bản vẽ AutoCAD (.dwg).",
-   "img": [
-    "previews/XDA-CK-0155/1.jpg"
+    "previews/XDA-MCC-0001/1.jpg",
+    "previews/XDA-MCC-0001/2.jpg"
    ]
   }
  ]
