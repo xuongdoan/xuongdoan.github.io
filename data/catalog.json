@@ -2669,21 +2669,21 @@
    ]
   },
   {
-   "ma": "XDA-DATN-0009",
+   "ma": "XDA-MCC-0001",
    "t": "Thiết kế máy tiện ren vít vạn năng (tham khảo máy 1K62)",
    "ng": "CK",
-   "lo": "DATN",
-   "mon": "DATN",
+   "lo": "DAMH",
+   "mon": "MCC",
    "v": 0,
    "pg": 100,
    "bv": 0,
    "f": ".doc .dwg",
    "mb": 4.1,
    "d": "2026-12-19",
-   "mt": "Đồ án tốt nghiệp ngành cơ khí. Thuyết minh 100 trang và bản vẽ AutoCAD khai triển hộp tốc độ, hộp chạy dao, đồ thị vòng quay máy tiện ren vít vạn năng.",
+   "mt": "Đồ án môn học Máy công cụ. Thuyết minh 100 trang và bản vẽ AutoCAD khai triển hộp tốc độ, hộp chạy dao, đồ thị vòng quay máy tiện ren vít vạn năng.",
    "img": [
-    "previews/XDA-DATN-0009/1.jpg",
-    "previews/XDA-DATN-0009/2.jpg"
+    "previews/XDA-MCC-0001/1.jpg",
+    "previews/XDA-MCC-0001/2.jpg"
    ]
   }
  ]
