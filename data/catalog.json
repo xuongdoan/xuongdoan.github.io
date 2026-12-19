@@ -2514,6 +2514,177 @@
    "img": [
     "previews/XDA-CK-0119/1.jpg"
    ]
+  },
+  {
+   "ma": "XDA-DATN-0001",
+   "t": "Nghiên cứu tính toán, thiết kế máy ép cơ khí dùng cơ cấu vít me để ép chi tiết nhỏ",
+   "ng": "CK",
+   "lo": "DATN",
+   "mon": "DATN",
+   "v": 0,
+   "pg": 86,
+   "bv": 0,
+   "f": ".docx .pptx .dwg .pdf",
+   "mb": 5.8,
+   "d": "2026-12-19",
+   "mt": "Đồ án tốt nghiệp ngành cơ khí. Thuyết minh 86 trang: tính toán, thiết kế máy ép cơ khí dùng cơ cấu vít me, mô phỏng bền thân máy (FEM), bản vẽ lắp và bản vẽ chi tiết AutoCAD, kèm slide bảo vệ.",
+   "img": [
+    "previews/XDA-DATN-0001/1.jpg",
+    "previews/XDA-DATN-0001/2.jpg",
+    "previews/XDA-DATN-0001/3.jpg",
+    "previews/XDA-DATN-0001/4.jpg",
+    "previews/XDA-DATN-0001/5.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-DATN-0002",
+   "t": "Nghiên cứu thiết kế và chế tạo máy đùn sợi nhựa gia cường in 3D FDM năng suất nhỏ",
+   "ng": "CK",
+   "lo": "DATN",
+   "mon": "DATN",
+   "v": 0,
+   "pg": 99,
+   "bv": 0,
+   "f": ".pdf .dwg",
+   "mb": 4.5,
+   "d": "2026-12-19",
+   "mt": "Đồ án tốt nghiệp ngành cơ khí. Thuyết minh 99 trang về thiết kế, chế tạo máy đùn sợi nhựa in 3D FDM; mô hình 3D các cụm, bản vẽ lắp và chi tiết AutoCAD.",
+   "img": [
+    "previews/XDA-DATN-0002/1.jpg",
+    "previews/XDA-DATN-0002/2.jpg",
+    "previews/XDA-DATN-0002/3.jpg",
+    "previews/XDA-DATN-0002/4.jpg",
+    "previews/XDA-DATN-0002/5.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-DATN-0003",
+   "t": "Nghiên cứu, thiết kế và thi công cánh tay robot 6 bậc tự do phân loại sản phẩm theo màu sắc và mã QR (Modbus TCP/IP)",
+   "ng": "CK",
+   "lo": "DATN",
+   "mon": "DATN",
+   "v": 0,
+   "pg": 71,
+   "bv": 0,
+   "f": ".pdf",
+   "mb": 9.1,
+   "d": "2026-12-19",
+   "mt": "Đồ án tốt nghiệp ngành cơ khí. Báo cáo 71 trang: thiết kế cơ khí cánh tay robot 6 bậc tự do, động học, bộ điều khiển, giao diện HMI và truyền thông Modbus TCP/IP; kèm bản vẽ lắp ráp và tài liệu servo.",
+   "img": [
+    "previews/XDA-DATN-0003/1.jpg",
+    "previews/XDA-DATN-0003/2.jpg",
+    "previews/XDA-DATN-0003/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-DATN-0004",
+   "t": "Thiết kế và chế tạo thùng rác thông minh",
+   "ng": "CK",
+   "lo": "DATN",
+   "mon": "DATN",
+   "v": 0,
+   "pg": 115,
+   "bv": 0,
+   "f": ".pdf",
+   "mb": 6.4,
+   "d": "2026-12-19",
+   "mt": "Đồ án tốt nghiệp ngành cơ khí. Thuyết minh 115 trang: thiết kế cơ khí, mạch điều khiển Arduino, quy trình công nghệ gia công gối đỡ và bánh răng, thiết kế đồ gá; kèm các bản vẽ PDF.",
+   "img": [
+    "previews/XDA-DATN-0004/1.jpg",
+    "previews/XDA-DATN-0004/2.jpg",
+    "previews/XDA-DATN-0004/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-DATN-0005",
+   "t": "Robot delta gắp sản phẩm trên băng tải",
+   "ng": "CK",
+   "lo": "DATN",
+   "mon": "DATN",
+   "v": 0,
+   "pg": 0,
+   "bv": 0,
+   "f": ".png, mã nguồn",
+   "mb": 0.3,
+   "d": "2026-12-19",
+   "mt": "Đồ án tốt nghiệp ngành cơ khí. Mô hình 3D robot delta gắp và phân loại sản phẩm trên băng tải kèm tủ điện, cùng mã nguồn điều khiển. Bộ này chưa có thuyết minh.",
+   "img": [
+    "previews/XDA-DATN-0005/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-DATN-0006",
+   "t": "Thiết kế máy nghiền băm nhựa",
+   "ng": "CK",
+   "lo": "DATN",
+   "mon": "DATN",
+   "v": 0,
+   "pg": 0,
+   "bv": 0,
+   "f": ".dwg .pdf",
+   "mb": 3.7,
+   "d": "2026-12-19",
+   "mt": "Đồ án tốt nghiệp ngành cơ khí. Bộ bản vẽ máy nghiền băm nhựa: bản vẽ lắp, khung máy, hộp dao, lưỡi dao, trục, phễu cấp liệu… (AutoCAD và PDF). Chưa có thuyết minh.",
+   "img": [
+    "previews/XDA-DATN-0006/1.jpg",
+    "previews/XDA-DATN-0006/2.jpg",
+    "previews/XDA-DATN-0006/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-DATN-0007",
+   "t": "Thiết kế máy in 3D",
+   "ng": "CK",
+   "lo": "DATN",
+   "mon": "DATN",
+   "v": 0,
+   "pg": 0,
+   "bv": 0,
+   "f": ".dwg",
+   "mb": 11.9,
+   "d": "2026-12-19",
+   "mt": "Đồ án tốt nghiệp ngành cơ khí. Bộ bản vẽ AutoCAD máy in 3D (bản vẽ tổng và chi tiết, hai phiên bản L2, L3). Chưa có thuyết minh.",
+   "img": [
+    "previews/XDA-DATN-0007/1.jpg",
+    "previews/XDA-DATN-0007/2.jpg",
+    "previews/XDA-DATN-0007/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-DATN-0008",
+   "t": "Thiết kế và chế tạo đồ gá kiểm tra độ đồng trục của các bề mặt trụ trên một trục",
+   "ng": "CK",
+   "lo": "DATN",
+   "mon": "DATN",
+   "v": 0,
+   "pg": 0,
+   "bv": 0,
+   "f": ".dwg",
+   "mb": 2.3,
+   "d": "2026-12-19",
+   "mt": "Đồ án tốt nghiệp ngành cơ khí. Bộ bản vẽ AutoCAD: bản vẽ chi tiết, bản vẽ lồng phôi, sơ đồ đúc, quy trình công nghệ, sơ đồ nguyên công, sơ đồ nguyên lý và trục kiểm tra. Chưa có thuyết minh.",
+   "img": [
+    "previews/XDA-DATN-0008/1.jpg",
+    "previews/XDA-DATN-0008/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-DATN-0009",
+   "t": "Thiết kế máy tiện ren vít vạn năng (tham khảo máy 1K62)",
+   "ng": "CK",
+   "lo": "DATN",
+   "mon": "DATN",
+   "v": 0,
+   "pg": 100,
+   "bv": 0,
+   "f": ".doc .dwg",
+   "mb": 4.1,
+   "d": "2026-12-19",
+   "mt": "Đồ án tốt nghiệp ngành cơ khí. Thuyết minh 100 trang và bản vẽ AutoCAD khai triển hộp tốc độ, hộp chạy dao, đồ thị vòng quay máy tiện ren vít vạn năng.",
+   "img": [
+    "previews/XDA-DATN-0009/1.jpg",
+    "previews/XDA-DATN-0009/2.jpg"
+   ]
   }
  ]
 }
