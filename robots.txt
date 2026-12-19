@@ -1,4 +1,5 @@
 User-agent: *
+Disallow: /danh-cho-ha.jpg
 Allow: /
 
 Sitemap: https://xuongdoan.github.io/sitemap.xml
