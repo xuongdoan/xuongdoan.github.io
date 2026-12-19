@@ -2685,6 +2685,80 @@
     "previews/XDA-MCC-0001/1.jpg",
     "previews/XDA-MCC-0001/2.jpg"
    ]
+  },
+  {
+   "ma": "XDA-GT-0001",
+   "t": "Bài giảng phân tích sức bền (phân tích ứng suất) trên phần mềm",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 350000,
+   "pg": 19,
+   "bv": 0,
+   "f": ".pptx",
+   "mb": 1.2,
+   "d": "2026-12-19",
+   "mt": "Tài liệu do Bùi Hữu Quảng biên soạn. Bài giảng 19 slide: bài tập dầm thép chữ I chịu kéo, tính ứng suất và biến dạng, so sánh kết quả tính tay với kết quả mô phỏng.",
+   "img": [
+    "previews/XDA-GT-0001/1.jpg",
+    "previews/XDA-GT-0001/2.jpg",
+    "previews/XDA-GT-0001/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-GT-0002",
+   "t": "Bài giảng Dung sai hình học",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 350000,
+   "pg": 11,
+   "bv": 0,
+   "f": ".pptx",
+   "mb": 0.4,
+   "d": "2026-12-19",
+   "mt": "Tài liệu do Bùi Hữu Quảng biên soạn. Bài giảng 11 slide: định nghĩa dung sai kích thước và dung sai hình học, cách ghi ký hiệu khung dung sai trên bản vẽ.",
+   "img": [
+    "previews/XDA-GT-0002/1.jpg",
+    "previews/XDA-GT-0002/2.jpg",
+    "previews/XDA-GT-0002/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-GT-0003",
+   "t": "Bài giảng Layer trong AutoCAD",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 350000,
+   "pg": 13,
+   "bv": 0,
+   "f": ".pptx",
+   "mb": 1.3,
+   "d": "2026-12-19",
+   "mt": "Tài liệu do Bùi Hữu Quảng biên soạn. Bài giảng 13 slide: quản lý layer bằng Layer Properties Manager, các tính năng bật/tắt, cô lập, đóng băng, khóa layer trong AutoCAD.",
+   "img": [
+    "previews/XDA-GT-0003/1.jpg",
+    "previews/XDA-GT-0003/2.jpg",
+    "previews/XDA-GT-0003/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-GT-0004",
+   "t": "Đề thi trắc nghiệm AutoCAD",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 350000,
+   "pg": 3,
+   "bv": 0,
+   "f": ".docx",
+   "mb": 0.4,
+   "d": "2026-12-19",
+   "mt": "Tài liệu do Bùi Hữu Quảng biên soạn. Đề thi trắc nghiệm các lệnh vẽ và hiệu chỉnh cơ bản trong AutoCAD (LINE, CIRCLE, OFFSET, TRIM, MIRROR…).",
+   "img": [
+    "previews/XDA-GT-0004/1.jpg"
+   ]
   }
  ]
 }
