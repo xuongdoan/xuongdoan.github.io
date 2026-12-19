@@ -190,7 +190,7 @@ nav a[aria-current=page]{background:rgba(143,211,255,.16);color:#fff}
  <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap"><h2>Kho tài liệu</h2><span class="note" id="count"></span></div>
  <div class="tools">
   <div><label for="q">Tìm theo tên đề tài</label><input id="q" type="search" placeholder="Hộp giảm tốc, nhà phố, PLC, chuyển đổi số…"></div>
-  <div style="flex:0 1 210px"><label for="loai">Loại tài liệu</label><select id="loai"></select></div><div style="flex:0 1 230px"><label for="mon">Môn học</label><select id="mon"></select></div>
+  <div style="flex:0 1 210px"><label for="loai">Loại tài liệu</label><select id="loai"></select></div>
   <div style="flex:0 1 210px"><label for="sort">Sắp xếp</label><select id="sort"><option value="new">Mới đăng</option><option value="az">Tên A đến Z</option></select></div>
  </div>
  <div class="chips" id="chips"></div>
@@ -411,7 +411,7 @@ const C=window.XDA||{};
 const NG={CK:"Cơ khí",DD:"Điện – điện tử",XD:"Xây dựng",IT:"Công nghệ thông tin",KT:"Kinh tế – quản lý",KH:"Ngành khác"};
 const NGC={CK:"#0b4a9a",DD:"#5b3fb0",XD:"#0f6f78",IT:"#1f6fd1",KT:"#b3471a",KH:"#4a5a70"};
 const LO={DAMH:"Đồ án môn học",DATN:"Đồ án tốt nghiệp",LV:"Luận văn, khóa luận",TL:"Tiểu luận",BTL:"Bài tập lớn",BCTT:"Báo cáo thực tập",BV:"Bản vẽ kỹ sư"};
-const MON={CNCTM:"Công nghệ chế tạo máy",CTM:"Chi tiết máy"};
+const MON={CNCTM:"Đồ án Công nghệ chế tạo máy",CTM:"Đồ án Chi tiết máy",MCC:"Đồ án Máy công cụ",BTL:"Bài tập lớn cơ khí"};
 const LOI={DAMH:0,DATN:1,LV:2,TL:3,BTL:4,BCTT:5,BV:6};
 const ICON=[
  '<path d="M10 6h16l6 6v22H10z M26 6v6h6"/><path d="M15 18h12M15 23h12M15 28h8"/>',
@@ -433,15 +433,14 @@ try{cart=JSON.parse(localStorage.getItem("xda-cart")||"[]")}catch(e){}
 const saveCart=()=>{try{localStorage.setItem("xda-cart",JSON.stringify(cart))}catch(e){}$("cartN").textContent=cart.length};
 
 /* tuỳ chọn lọc */
-$("chips").innerHTML=[`<button type="button" class="chip" data-c="" aria-pressed="true">Tất cả ngành</button>`,...Object.entries(NG).map(([k,v])=>`<button type="button" class="chip" data-c="${k}" aria-pressed="false">${v}</button>`)].join("");
-["c-cat","b-cat"].forEach(id=>$(id).innerHTML=Object.values(NG).map(c=>`<option>${c}</option>`).join(""));
+$("chips").innerHTML=[`<button type="button" class="chip" data-c="" aria-pressed="true">Tất cả</button>`,...Object.entries(MON).map(([k,v])=>`<button type="button" class="chip" data-c="m:${k}" aria-pressed="false">${v}</button>`),...Object.entries(NG).filter(([k])=>k!=="CK").map(([k,v])=>`<button type="button" class="chip" data-c="${k}" aria-pressed="false">${v}</button>`)].join("");
+["c-cat","b-cat"].forEach(id=>$(id).innerHTML=[...Object.values(MON).map(v=>"Cơ khí – "+v),"Cơ khí – khác",...Object.entries(NG).filter(([k])=>k!=="CK").map(([,v])=>v)].map(c=>`<option>${c}</option>`).join(""));
 ["c-loai","b-loai"].forEach(id=>$(id).innerHTML=Object.values(LO).map(c=>`<option>${c}</option>`).join(""));
-$("mon").innerHTML=`<option value="">Tất cả môn</option>`+Object.entries(MON).map(([k,v])=>`<option value="${k}">${v}</option>`).join("");
 $("loai").innerHTML=`<option value="">Tất cả loại</option>`+Object.entries(LO).map(([k,v])=>`<option value="${k}">${v}</option>`).join("");
 
 function list(){
- const q=$("q").value.trim().toLowerCase(),s=$("sort").value,lo=$("loai").value,mo=$("mon").value;
- const r=P.filter(p=>(!cat||p.ng===cat)&&(!lo||p.lo===lo)&&(!mo||p.mon===mo)&&(!q||(p.ma+" "+p.t+" "+p.f+" "+p.mt).toLowerCase().includes(q)));
+ const q=$("q").value.trim().toLowerCase(),s=$("sort").value,lo=$("loai").value;
+ const r=P.filter(p=>(!cat||(cat.startsWith("m:")?(p.mon===cat.slice(2)||(cat==="m:BTL"&&p.ng==="CK"&&p.lo==="BTL")):p.ng===cat))&&(!lo||p.lo===lo)&&(!q||(p.ma+" "+p.t+" "+p.f+" "+p.mt).toLowerCase().includes(q)));
  r.sort((a,b)=>s==="az"?String(a.t).localeCompare(String(b.t),"vi"):String(b.d).localeCompare(String(a.d)));
  return r;
 }
@@ -458,7 +457,7 @@ fetch("data/catalog.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{
  const m=location.hash.match(/^#(XDA-[A-Z]{2}-\d+)$/);if(m)showItem(m[1]);
 }).catch(()=>{$("grid").innerHTML=`<div class="empty">Chưa tải được danh mục. Hãy tải lại trang.</div>`});
 
-$("q").addEventListener("input",draw);$("loai").addEventListener("change",draw);$("mon").addEventListener("change",draw);$("sort").addEventListener("change",draw);
+$("q").addEventListener("input",draw);$("loai").addEventListener("change",draw);$("sort").addEventListener("change",draw);
 $("hq").addEventListener("keydown",e=>{if(e.key!=="Enter")return;$("q").value=$("hq").value;draw();if(location.hash!=="#list")location.hash="list";else $("list").scrollIntoView()});
 $("chips").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(!b)return;cat=b.dataset.c;$("chips").querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()});
 
