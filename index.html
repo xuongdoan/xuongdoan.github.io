@@ -411,9 +411,9 @@ dialog::backdrop{background:rgba(0,20,50,.65)}
 const C=window.XDA||{};
 const NG={CK:"Cơ khí",DD:"Điện – điện tử",XD:"Xây dựng",IT:"Công nghệ thông tin",KT:"Kinh tế – quản lý",KH:"Ngành khác"};
 const NGC={CK:"#0b4a9a",DD:"#5b3fb0",XD:"#0f6f78",IT:"#1f6fd1",KT:"#b3471a",KH:"#4a5a70"};
-const LO={DAMH:"Đồ án môn học",DATN:"Đồ án tốt nghiệp",LV:"Luận văn, khóa luận",TL:"Tiểu luận",BTL:"Bài tập lớn",BCTT:"Báo cáo thực tập",BV:"Bản vẽ kỹ sư"};
-const MON={CNCTM:"Đồ án Công nghệ chế tạo máy",CTM:"Đồ án Chi tiết máy",MCC:"Đồ án Máy công cụ",DATN:"Đồ án tốt nghiệp",BTL:"Bài tập lớn"};
-const LOI={DAMH:0,DATN:1,LV:2,TL:3,BTL:4,BCTT:5,BV:6};
+const LO={DAMH:"Đồ án môn học",DATN:"Đồ án tốt nghiệp",LV:"Luận văn, khóa luận",TL:"Tiểu luận",BTL:"Bài tập lớn",BCTT:"Báo cáo thực tập",BV:"Bản vẽ kỹ sư",GT:"Giáo trình, tài liệu"};
+const MON={CNCTM:"Đồ án Công nghệ chế tạo máy",CTM:"Đồ án Chi tiết máy",MCC:"Đồ án Máy công cụ",DATN:"Đồ án tốt nghiệp",BTL:"Bài tập lớn",GT:"Giáo trình – tài liệu"};
+const LOI={DAMH:0,DATN:1,LV:2,TL:3,BTL:4,BCTT:5,BV:6,GT:2};
 const ICON=[
  '<path d="M10 6h16l6 6v22H10z M26 6v6h6"/><path d="M15 18h12M15 23h12M15 28h8"/>',
  '<path d="M4 16l16-8 16 8-16 8z"/><path d="M11 20v7c5 4 13 4 18 0v-7M36 16v9"/>',
@@ -443,7 +443,7 @@ $("loai").innerHTML=`<option value="">Tất cả loại</option>`+Object.entries
 
 function list(){
  const q=$("q").value.trim().toLowerCase(),s=$("sort").value,lo=$("loai").value;
- const r=P.filter(p=>(!cat||p.ng===cat)&&(!(cat==="CK"&&mon)||p.mon===mon||((mon==="BTL"||mon==="DATN")&&p.lo===mon))&&(!lo||p.lo===lo)&&(!q||(p.ma+" "+p.t+" "+p.f+" "+p.mt).toLowerCase().includes(q)));
+ const r=P.filter(p=>(!cat||p.ng===cat)&&(!(cat==="CK"&&mon)||p.mon===mon||((mon==="BTL"||mon==="DATN"||mon==="GT")&&p.lo===mon))&&(!lo||p.lo===lo)&&(!q||(p.ma+" "+p.t+" "+p.f+" "+p.mt).toLowerCase().includes(q)));
  r.sort((a,b)=>s==="az"?String(a.t).localeCompare(String(b.t),"vi"):String(b.d).localeCompare(String(a.d)));
  return r;
 }
@@ -452,7 +452,7 @@ const badges=p=>String(p.f||"").split(/\s+/).filter(Boolean).slice(0,5).map(x=>`
 function draw(){
  const r=list();
  $("count").textContent=P.length?r.length+" / "+P.length+" tài liệu":"";
- $("grid").innerHTML=r.length?r.map(p=>{const im=safeImg((p.img||[])[0]);return `<article class="card"><div class="th${im?" has":""}" style="${grad(p)}">${im?`<img src="${im}" alt="" loading="lazy">`:svg(p.lo)}<span class="tag">${esc(LO[p.lo]||"")}</span></div><div class="bd"><span class="cat">${esc(MON[p.mon]||NG[p.ng]||"")} · <span class="code">${esc(p.ma)}</span></span><h3>${esc(p.t)}</h3><span class="meta">${esc(meta(p))}</span><div class="badges">${badges(p)}</div><div class="row"><span class="price">${vnd(p.v)}</span><span class="acts"><button type="button" class="ghost" data-view="${esc(p.ma)}">Chi tiết</button><button type="button" data-add="${esc(p.ma)}">${cart.includes(p.ma)?"Đã thêm":"Thêm"}</button></span></div></div></article>`}).join(""):`<div class="empty">${P.length?"Không có tài liệu khớp với tìm kiếm.":loaded?"Kho tài liệu đang được cập nhật. Liên hệ Zalo "+esc(C.ZALO||"")+" để hỏi tài liệu bạn cần.":"Đang tải danh mục…"}</div>`;
+ $("grid").innerHTML=r.length?r.map(p=>{const im=safeImg((p.img||[])[0]);return `<article class="card"><div class="th${im?" has":""}" style="${grad(p)}">${im?`<img src="${im}" alt="" loading="lazy">`:svg(p.lo)}<span class="tag">${esc(LO[p.lo]||"")}</span></div><div class="bd"><span class="cat">${esc(MON[p.mon]||NG[p.ng]||"")} · <span class="code">${esc(p.ma)}</span></span><h3>${esc(p.t)}</h3><span class="meta">${esc(meta(p))}</span><div class="badges">${badges(p)}</div><div class="row"><span class="price">${vnd(p.v)}</span><span class="acts"><button type="button" class="ghost" data-view="${esc(p.ma)}">Chi tiết</button><button type="button" data-add="${esc(p.ma)}">${cart.includes(p.ma)?"Đã thêm":"Thêm"}</button></span></div></div></article>`}).join(""):`<div class="empty">${P.length?($("q").value.trim()?"Không có tài liệu khớp với tìm kiếm.":"Mục này đang được cập nhật tài liệu. Bạn cần tài liệu nào, nhắn Zalo "+esc(C.ZALO||"")+" để được hỗ trợ."):loaded?"Kho tài liệu đang được cập nhật. Liên hệ Zalo "+esc(C.ZALO||"")+" để hỏi tài liệu bạn cần.":"Đang tải danh mục…"}</div>`;
 }
 fetch("data/catalog.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{
  P=(j.tai_lieu||[]).filter(p=>p&&p.ma);loaded=true;
