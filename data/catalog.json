@@ -2908,6 +2908,99 @@
     "previews/XDA-GT-0012/1.jpg",
     "previews/XDA-GT-0012/2.jpg"
    ]
+  },
+  {
+   "ma": "XDA-GT-0013",
+   "t": "Tài liệu gia công CAM trong NX (Unigraphics)",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 0,
+   "pg": 0,
+   "bv": 0,
+   "f": ".pdf",
+   "mb": 11.4,
+   "d": "2026-12-19",
+   "mt": "Trình tự lập trình NC, các thanh công cụ gia công, tạo đường chạy dao và xuất chương trình trong NX CAM. Tài liệu tham khảo, chia sẻ miễn phí khi đã được tác giả đồng ý.",
+   "img": [
+    "previews/XDA-GT-0013/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-GT-0014",
+   "t": "Tối ưu hệ thống kênh dẫn nhựa trên Moldflow (CAE)",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 0,
+   "pg": 45,
+   "bv": 0,
+   "f": ".pdf",
+   "mb": 2.9,
+   "d": "2026-12-19",
+   "mt": "Phân tích dòng chảy nhựa và tối ưu kích thước kênh dẫn, cổng phun trên Moldflow. Tài liệu tham khảo, chia sẻ miễn phí khi đã được tác giả đồng ý.",
+   "img": [
+    "previews/XDA-GT-0014/1.jpg",
+    "previews/XDA-GT-0014/2.jpg",
+    "previews/XDA-GT-0014/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-GT-0015",
+   "t": "NX Motion Simulator – mô phỏng chuyển động và động học cơ cấu (tiếng Anh)",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 0,
+   "pg": 39,
+   "bv": 0,
+   "f": ".pdf",
+   "mb": 1.4,
+   "d": "2026-12-19",
+   "mt": "Dựng mô hình và mô phỏng động học cơ cấu khâu bản lề bằng NX Motion (tài liệu tiếng Anh). Tài liệu tham khảo, chia sẻ miễn phí khi đã được tác giả đồng ý.",
+   "img": [
+    "previews/XDA-GT-0015/1.jpg",
+    "previews/XDA-GT-0015/2.jpg",
+    "previews/XDA-GT-0015/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-GT-0016",
+   "t": "Teamcenter & NX Tips – bản vẽ lắp và hình chiếu phân rã (tiếng Anh)",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 0,
+   "pg": 13,
+   "bv": 0,
+   "f": ".pdf",
+   "mb": 2.1,
+   "d": "2026-12-19",
+   "mt": "Mẹo dùng Teamcenter và NX: tạo arrangement, exploded view, đường nối và chuyển sang bản vẽ 2D. Tài liệu tham khảo, chia sẻ miễn phí khi đã được tác giả đồng ý.",
+   "img": [
+    "previews/XDA-GT-0016/1.jpg",
+    "previews/XDA-GT-0016/2.jpg",
+    "previews/XDA-GT-0016/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-GT-0017",
+   "t": "100 bài tập AutoCAD 2D và 3D (100 CAD Exercises) kèm file .dwg",
+   "ng": "CK",
+   "lo": "GT",
+   "mon": "GT",
+   "v": 0,
+   "pg": 0,
+   "bv": 0,
+   "f": ".pdf .dwg",
+   "mb": 28.0,
+   "d": "2026-12-19",
+   "mt": "Bộ 100 bài tập vẽ AutoCAD 2D và 3D kèm 102 file bản vẽ .dwg để luyện tập. Tài liệu tham khảo, chia sẻ miễn phí khi đã được tác giả đồng ý.",
+   "img": [
+    "previews/XDA-GT-0017/1.jpg",
+    "previews/XDA-GT-0017/2.jpg",
+    "previews/XDA-GT-0017/3.jpg"
+   ]
   }
  ]
 }
