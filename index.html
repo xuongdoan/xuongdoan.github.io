@@ -40,6 +40,29 @@ label{display:block;font-weight:600;font-size:15px;margin:14px 0 6px}
 .band{padding-block:clamp(32px,5vw,72px)}
 .note{font-size:13px;color:var(--mute)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Linh vật donate */
+.donate{position:fixed;right:14px;bottom:14px;z-index:60;border:0;background:none;padding:0;cursor:pointer;width:128px;filter:drop-shadow(0 6px 10px rgba(0,30,70,.28));animation:dn-bob 2.6s ease-in-out infinite}
+.donate:focus-visible{outline:3px solid var(--pink);outline-offset:4px;border-radius:14px}
+.donate svg{display:block;width:100%;height:auto}
+.donate .tip{position:absolute;right:8px;top:-30px;background:var(--sea);color:#fff;font-size:12px;font-weight:600;padding:4px 9px;border-radius:999px;white-space:nowrap;opacity:0;transform:translateY(6px);transition:.2s}
+.donate:hover .tip,.donate:focus-visible .tip{opacity:1;transform:none}
+.donate:hover{animation-duration:1.1s}
+#dn-gear{transform-origin:60px 112px;animation:dn-spin 6s linear infinite}
+#dn-arm{transform-origin:84px 104px;animation:dn-wave 1.4s ease-in-out infinite}
+#dn-sign{transform-origin:34px 70px;animation:dn-tilt 2.6s ease-in-out infinite}
+#dn-eyes{transform-origin:60px 96px;animation:dn-blink 4s infinite}
+#dn-tassel{transform-origin:76px 66px;animation:dn-tilt 1.3s ease-in-out infinite}
+@keyframes dn-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes dn-spin{to{transform:rotate(360deg)}}
+@keyframes dn-wave{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(22deg)}}
+@keyframes dn-tilt{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes dn-blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@media (max-width:640px){.donate{width:104px;right:8px;bottom:8px}}
+@media (prefers-reduced-motion:reduce){.donate,.donate *{animation:none!important}}
+#dDonate{width:min(440px,94vw)}#dDonate .dlg{text-align:center}
+#dDonate img{width:260px;max-width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff;padding:8px}
+#dDonate .heart{font-size:30px;line-height:1}
 </style>
 </head>
 <body>
@@ -406,6 +429,47 @@ dialog::backdrop{background:rgba(0,20,50,.65)}
  </form>
  <div id="payBox" hidden></div>
 </div></dialog>
+
+<button type="button" class="donate" id="donateBtn" aria-label="Donate ủng hộ nhóm quản trị, bấm để xem mã QR">
+ <span class="tip">Bấm để ủng hộ</span>
+ <svg viewBox="0 0 120 150" aria-hidden="true">
+  <g id="dn-sign">
+   <rect x="33" y="62" width="4" height="52" rx="2" fill="#8a5a2b"/>
+   <rect x="2" y="6" width="74" height="58" rx="10" fill="#f7931e" stroke="#fff" stroke-width="3"/>
+   <text x="39" y="27" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="15" fill="#fff">DONATE</text>
+   <text x="39" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="9" fill="#002a5c">ủng hộ nhóm</text>
+   <text x="39" y="54" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="9" fill="#002a5c">quản trị ♥</text>
+  </g>
+  <g id="dn-gear">
+   <circle cx="60" cy="112" r="30" fill="#002a5c"/>
+   <g fill="#002a5c">
+    <rect x="55" y="76" width="10" height="10" rx="2"/><rect x="55" y="138" width="10" height="10" rx="2"/>
+    <rect x="24" y="107" width="10" height="10" rx="2"/><rect x="86" y="107" width="10" height="10" rx="2"/>
+    <rect x="31" y="84" width="10" height="10" rx="2" transform="rotate(45 36 89)"/><rect x="79" y="84" width="10" height="10" rx="2" transform="rotate(45 84 89)"/>
+    <rect x="31" y="130" width="10" height="10" rx="2" transform="rotate(45 36 135)"/><rect x="79" y="130" width="10" height="10" rx="2" transform="rotate(45 84 135)"/>
+   </g>
+  </g>
+  <circle cx="60" cy="112" r="24" fill="#fff"/>
+  <g id="dn-eyes"><ellipse cx="51" cy="106" rx="4" ry="5" fill="#002a5c"/><ellipse cx="69" cy="106" rx="4" ry="5" fill="#002a5c"/>
+   <circle cx="52.5" cy="104" r="1.4" fill="#fff"/><circle cx="70.5" cy="104" r="1.4" fill="#fff"/></g>
+  <circle cx="45" cy="116" r="3.5" fill="#ffb3a7"/><circle cx="75" cy="116" r="3.5" fill="#ffb3a7"/>
+  <path d="M52 118 Q60 127 68 118" fill="none" stroke="#002a5c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M38 112 L30 96" stroke="#002a5c" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="34" cy="88" r="5" fill="#002a5c"/>
+  <g id="dn-arm"><path d="M84 106 L100 92" stroke="#002a5c" stroke-width="5" stroke-linecap="round"/><circle cx="102" cy="90" r="5" fill="#002a5c"/></g>
+  <polygon points="60,72 88,82 60,92 32,82" fill="#002a5c"/>
+  <rect x="48" y="84" width="24" height="8" rx="2" fill="#002a5c"/>
+  <g id="dn-tassel"><path d="M76 81 L80 96" stroke="#f7931e" stroke-width="2.5"/><circle cx="80" cy="98" r="3" fill="#f7931e"/></g>
+ </svg>
+</button>
+<dialog id="dDonate"><div class="dlg">
+ <div class="heart">💛</div>
+ <h3>Ủng hộ nhóm quản trị Xưởng Đồ Án</h3>
+ <p class="note">Mỗi khoản ủng hộ giúp nhóm duy trì web và cập nhật thêm tài liệu. Cảm ơn bạn rất nhiều!</p>
+ <img id="dnQr" alt="Mã QR ủng hộ nhóm quản trị" width="260" height="260">
+ <p class="note" id="dnInfo"></p>
+ <button type="button" class="ghost" id="dnClose">Đóng</button>
+</div></dialog>
 <script>
 {
 const C=window.XDA||{};
@@ -568,7 +632,19 @@ $("aiDesc").addEventListener("click",async()=>{
 });
 
 saveCart();draw();route();
+// Linh vật donate
+(()=>{const d=$("dDonate"),img=$("dnQr");
+ $("donateBtn").addEventListener("click",()=>{
+  if(!img.dataset.set){img.dataset.set=1;
+   img.src=C.NGAN_HANG&&C.SO_TAI_KHOAN?`https://img.vietqr.io/image/${encodeURIComponent(C.NGAN_HANG)}-${encodeURIComponent(C.SO_TAI_KHOAN)}-compact2.png?addInfo=${encodeURIComponent("Ung ho Xuong Do An")}&accountName=${encodeURIComponent(C.CHU_TAI_KHOAN||"")}`:"qr-chuyen-khoan.png";
+   img.addEventListener("error",()=>{img.src="qr-chuyen-khoan.png"},{once:true});
+   $("dnInfo").textContent=[C.TEN_NGAN_HANG||"",C.SO_TAI_KHOAN||"",C.CHU_TAI_KHOAN||""].filter(Boolean).join(" · ")+" · Nội dung gợi ý: Ung ho Xuong Do An";}
+  d.showModal()});
+ $("dnClose").addEventListener("click",()=>d.close());
+ d.addEventListener("click",e=>{if(e.target===d)d.close()});
+})();
 }
+
 </script>
 </body>
 </html>
