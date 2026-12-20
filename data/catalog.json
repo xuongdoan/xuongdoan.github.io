@@ -6057,6 +6057,303 @@
     "previews/XDA-CK-0287/2.jpg",
     "previews/XDA-CK-0287/3.jpg"
    ]
+  },
+  {
+   "ma": "XDA-CK-0288",
+   "t": "Thiết kế quy trình công nghệ gia công càng gạt một đầu dài, một đầu hình quạt (thuyết minh chưa đầy đủ)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 0,
+   "bv": 13,
+   "f": ".dwg",
+   "mb": 0.7,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh chưa đầy đủ: bộ này KHÔNG có file thuyết minh, chỉ có bản vẽ. Bộ bản vẽ AutoCAD càng gạt (gang xám): bản vẽ chi tiết, bản vẽ đánh số bề mặt, bản vẽ phôi, khuôn đúc, đồ gá và 8 bản vẽ sơ đồ nguyên công.",
+   "img": [
+    "previews/XDA-CK-0288/1.jpg",
+    "previews/XDA-CK-0288/2.jpg",
+    "previews/XDA-CK-0288/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0289",
+   "t": "Thiết kế quy trình công nghệ gia công phiến cơ sở (đế)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 32,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 0.7,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 32 trang quy trình công nghệ gia công chi tiết phiến cơ sở: phân tích chi tiết, chọn phôi, thiết kế nguyên công, lượng dư, chế độ cắt, thiết kế đồ gá khoan (máy 2H135). Bản vẽ AutoCAD: sơ đồ các nguyên công và bản vẽ đồ gá; không có bản vẽ chi tiết riêng. Thuyết minh soạn bằng font VNI (VNI-Times); nếu chữ hiển thị lỗi, cần cài bộ font VNI.",
+   "img": [
+    "previews/XDA-CK-0289/1.jpg",
+    "previews/XDA-CK-0289/2.jpg",
+    "previews/XDA-CK-0289/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0290",
+   "t": "Thiết kế quy trình công nghệ gia công giá đỡ đế cách xa lỗ (thuyết minh chưa đầy đủ)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 0,
+   "bv": 9,
+   "f": ".dwg",
+   "mb": 0.6,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh chưa đầy đủ: bộ này KHÔNG có file thuyết minh, chỉ có bản vẽ. Bản vẽ AutoCAD giá đỡ (gang xám GX15-32, 1,55 kg): bản vẽ chi tiết, lồng phôi, khuôn đúc và 6 bản vẽ nguyên công.",
+   "img": [
+    "previews/XDA-CK-0290/1.jpg",
+    "previews/XDA-CK-0290/2.jpg",
+    "previews/XDA-CK-0290/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0291",
+   "t": "Thiết kế quy trình công nghệ gia công gối đỡ nửa dưới cong (thuyết minh chưa đầy đủ)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 0,
+   "bv": 9,
+   "f": ".dwg",
+   "mb": 0.6,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh chưa đầy đủ: bộ này KHÔNG có file thuyết minh, chỉ có bản vẽ. Bản vẽ AutoCAD gối đỡ (gang xám GX15-32): bản vẽ chi tiết, bản vẽ phôi, đánh số bề mặt, đồ gá và 5 bản vẽ nguyên công.",
+   "img": [
+    "previews/XDA-CK-0291/1.jpg",
+    "previews/XDA-CK-0291/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0292",
+   "t": "Thiết kế quy trình công nghệ gia công thân hộp tốc độ bánh vít – trục vít",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 33,
+   "bv": 8,
+   "f": ".doc .dwg",
+   "mb": 0.7,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 33 trang quy trình công nghệ gia công thân hộp tốc độ bánh vít – trục vít: phân tích chi tiết, chọn phôi, thiết kế nguyên công, lượng dư, chế độ cắt, đồ gá. Bản vẽ AutoCAD: chi tiết, phôi và 6 bản vẽ nguyên công. Thuyết minh soạn bằng font VNI (VNI-Times); nếu chữ hiển thị lỗi, cần cài bộ font VNI.",
+   "img": [
+    "previews/XDA-CK-0292/1.jpg",
+    "previews/XDA-CK-0292/2.jpg",
+    "previews/XDA-CK-0292/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0293",
+   "t": "Thiết kế quy trình công nghệ gia công tay biên (bản Quang Minh)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 35,
+   "bv": 11,
+   "f": ".doc .dwg",
+   "mb": 1.3,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 35 trang quy trình công nghệ gia công tay biên (chi tiết dạng càng): phân tích yêu cầu độ song song hai lỗ, chọn phôi đúc, thiết kế nguyên công, đồ gá, chế độ cắt và thời gian gia công. Bản vẽ AutoCAD: chi tiết, bản vẽ đúc, mẫu, đồ gá, 4 bản vẽ nguyên công, mô hình 3D. Bài làm khác với XDA-CK-0039, XDA-CK-0171. Thuyết minh soạn bằng font VNI (VNI-Times); nếu chữ hiển thị lỗi, cần cài bộ font VNI.",
+   "img": [
+    "previews/XDA-CK-0293/1.jpg",
+    "previews/XDA-CK-0293/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0294",
+   "t": "Thiết kế quy trình công nghệ gia công tay biên hai đầu vuông",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 45,
+   "bv": 11,
+   "f": ".pdf .doc .dwg",
+   "mb": 7.1,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 45 trang (bản PDF in và các file Word theo chương): xác định dạng sản xuất, phân tích chi tiết, chọn phôi, tiến trình gia công, thiết kế nguyên công, lượng dư và kích thước trung gian, chế độ cắt, tính toán thiết kế đồ gá khoan – khoét – doa. Bản vẽ: chi tiết, phôi, đánh số bề mặt, đồ gá, 7 tờ nguyên công (PDF và AutoCAD).",
+   "img": [
+    "previews/XDA-CK-0294/1.jpg",
+    "previews/XDA-CK-0294/2.jpg",
+    "previews/XDA-CK-0294/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0295",
+   "t": "Thiết kế quy trình công nghệ gia công thân giữa bơm thủy lực",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 51,
+   "bv": 19,
+   "f": ".doc .dwg",
+   "mb": 3.6,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 51 trang quy trình công nghệ gia công thân giữa bơm thủy lực (bơm bánh răng): phân tích chi tiết, chọn phôi, thiết kế các nguyên công, lượng dư, chế độ cắt, thiết kế đồ gá; kèm một bản thuyết minh sửa trước đó (43 trang). Bộ bản vẽ AutoCAD: chi tiết, phôi, mô hình 3D, đồ gá và khoảng 17 bản vẽ nguyên công. Thuyết minh soạn bằng font VNI (VNI-Times); nếu chữ hiển thị lỗi, cần cài bộ font VNI.",
+   "img": [
+    "previews/XDA-CK-0295/1.jpg",
+    "previews/XDA-CK-0295/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0296",
+   "t": "Thiết kế quy trình công nghệ gia công nắp hộp tốc độ (thuyết minh chưa đầy đủ)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 5,
+   "bv": 6,
+   "f": ".doc .dwg",
+   "mb": 1.4,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh chưa đầy đủ: file thuyết minh chỉ có 5 trang (phần phân tích chi tiết). Chi tiết là phần nắp trên của vỏ hộp tốc độ, lắp ổ lăn 6203 (gang GX15-32, 1,7 kg). Bản vẽ AutoCAD: chi tiết, phôi đúc, sơ đồ nguyên công, tiến trình công nghệ, đồ gá, dụng cụ cắt. Thuyết minh soạn bằng font VNI (VNI-Times); nếu chữ hiển thị lỗi, cần cài bộ font VNI.",
+   "img": [
+    "previews/XDA-CK-0296/1.jpg",
+    "previews/XDA-CK-0296/2.jpg",
+    "previews/XDA-CK-0296/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0298",
+   "t": "Thiết kế quy trình công nghệ gia công giá đỡ mặt đế tròn bốn lỗ, bốn gân",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 29,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.9,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 29 trang chia theo file từng chương (lời nói đầu, chương 1–7, tổng kết, mục lục, tài liệu tham khảo): phân tích chi tiết, dạng sản xuất, chọn phôi, thiết kế nguyên công, lượng dư, chế độ cắt, đồ gá. Bản vẽ AutoCAD tổng hợp khổ A0 (chi tiết, phôi, nguyên công, đồ gá trong một file). Thuyết minh soạn bằng font VNI (VNI-Times); nếu chữ hiển thị lỗi, cần cài bộ font VNI.",
+   "img": [
+    "previews/XDA-CK-0298/1.jpg",
+    "previews/XDA-CK-0298/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0299",
+   "t": "Thiết kế quy trình công nghệ gia công thân đỡ trục hai gân",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 58,
+   "bv": 10,
+   "f": ".docx .dwg",
+   "mb": 7.1,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 58 trang quy trình công nghệ gia công thân đỡ trục hai gân: phân tích chi tiết, chọn phôi đúc, phương án gia công, thiết kế nguyên công, tính lượng dư, chế độ cắt, tính toán đồ gá (lực và mô-men). Bản vẽ AutoCAD: chi tiết, phôi đúc, lồng phôi, các phương án gia công, nguyên công, đồ gá, mô hình 3D. Thuyết minh soạn bằng font VNI (VNI-Times); nếu chữ hiển thị lỗi, cần cài bộ font VNI.",
+   "img": [
+    "previews/XDA-CK-0299/1.jpg",
+    "previews/XDA-CK-0299/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0300",
+   "t": "Thiết kế quy trình công nghệ gia công chạc bánh răng thay thế (thuyết minh chưa đầy đủ)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 9,
+   "bv": 14,
+   "f": ".doc .dwg",
+   "mb": 0.7,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh chưa đầy đủ: chỉ có phần tra bảng chế độ cắt (9 trang) và bảng tổng hợp nguyên công, không có thuyết minh hoàn chỉnh. Bộ bản vẽ AutoCAD khá đầy đủ: chi tiết đánh số bề mặt, phôi, 2 phương án công nghệ, khoảng 10 bản vẽ nguyên công, bản vẽ đồ gá. Thuyết minh soạn bằng font VNI (VNI-Times); nếu chữ hiển thị lỗi, cần cài bộ font VNI.",
+   "img": [
+    "previews/XDA-CK-0300/1.jpg",
+    "previews/XDA-CK-0300/2.jpg",
+    "previews/XDA-CK-0300/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0301",
+   "t": "Thiết kế quy trình công nghệ gia công giá điều chỉnh (thuyết minh chưa đầy đủ)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 10,
+   "bv": 4,
+   "f": ".doc .dwg",
+   "mb": 0.5,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh chưa đầy đủ: file thuyết minh chỉ có 10 trang. Bản vẽ AutoCAD giá điều chỉnh (gang GX15-32): bản vẽ chi tiết, lồng phôi, bản vẽ dựng khối. Thuyết minh soạn bằng font VNI (VNI-Times); nếu chữ hiển thị lỗi, cần cài bộ font VNI.",
+   "img": [
+    "previews/XDA-CK-0301/1.jpg",
+    "previews/XDA-CK-0301/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-MCC-0002",
+   "t": "Thiết kế máy phay ngang vạn năng (tham khảo máy 6H82)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "MCC",
+   "v": 350000,
+   "pg": 130,
+   "bv": 7,
+   "f": ".doc .dwg",
+   "mb": 0.9,
+   "d": "2026-12-20",
+   "mt": "Đồ án Máy công cụ: thiết kế máy phay, bàn máy 1250×320 mm, 18 cấp tốc độ trục chính (30–1500 v/ph), 18 cấp chạy dao, chọn máy chuẩn 6H82. Thuyết minh khoảng 130 trang chia nhiều file: phân tích máy chuẩn, thiết kế động học hộp tốc độ và hộp chạy dao, tính bánh răng, trục, hệ thống điều khiển, mạch điện. Bản vẽ AutoCAD: hộp tốc độ, hộp chạy dao, hệ thống điều khiển, sơ đồ động, mạch điện. Thư mục gốc trong nguồn đặt tên là “Máy tiện” nhưng nội dung là máy phay. Thuyết minh soạn bằng font VNI (VNI-Times); nếu chữ hiển thị lỗi, cần cài bộ font VNI.",
+   "img": [
+    "previews/XDA-MCC-0002/1.jpg",
+    "previews/XDA-MCC-0002/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0303",
+   "t": "Thiết kế quy trình công nghệ gia công giá chỉnh lệch 135°",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 25,
+   "bv": 14,
+   "f": ".doc .dwg",
+   "mb": 1.0,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 25 trang quy trình công nghệ gia công giá chỉnh (chi tiết dạng càng, hai lỗ lệch 135°): yêu cầu độ song song các lỗ, chọn phôi, thiết kế nguyên công, đồ gá, chế độ cắt, thời gian gia công. Bản vẽ AutoCAD: chi tiết, phôi, 7 bản vẽ nguyên công, đồ gá. Thuyết minh soạn bằng font VNI (VNI-Times); nếu chữ hiển thị lỗi, cần cài bộ font VNI.",
+   "img": [
+    "previews/XDA-CK-0303/1.jpg",
+    "previews/XDA-CK-0303/2.jpg",
+    "previews/XDA-CK-0303/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0304",
+   "t": "Thiết kế quy trình công nghệ gia công trục khuỷu",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 25,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 18.6,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 25 trang quy trình công nghệ gia công trục khuỷu. Bản vẽ AutoCAD: bản vẽ chi tiết trục khuỷu và tập bản vẽ sơ đồ các nguyên công, đồ gá. Kèm thêm các bài giảng, hình ảnh tham khảo về cơ cấu trục khuỷu – thanh truyền có sẵn trong thư mục nguồn.",
+   "img": [
+    "previews/XDA-CK-0304/1.jpg",
+    "previews/XDA-CK-0304/2.jpg",
+    "previews/XDA-CK-0304/3.jpg"
+   ]
   }
  ]
 }
