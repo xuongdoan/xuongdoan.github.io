@@ -5999,6 +5999,64 @@
     "previews/XDA-GT-0035/1.jpg",
     "previews/XDA-GT-0035/2.jpg"
    ]
+  },
+  {
+   "ma": "XDA-CK-0285",
+   "t": "Thiết kế quy trình công nghệ gia công cán đưa tay đập (sản lượng 100.000 chiếc/năm)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 35,
+   "bv": 10,
+   "f": ".docx .dwg .pdf .sldprt",
+   "mb": 9.9,
+   "d": "2026-12-20",
+   "mt": "Đồ án Công nghệ chế tạo máy chi tiết cán đưa tay đập (gang xám GX18-36), sản lượng 100.000 chiếc/năm. Thuyết minh Word 35 trang: phân tích chi tiết, xác định dạng sản xuất, chọn phôi đúc trong khuôn cát (kèm bản vẽ mẫu đúc, khuôn đúc), thiết kế nguyên công, tính lượng dư, chế độ cắt, thiết kế đồ gá khoan – khoét – doa. Bộ bản vẽ AutoCAD đầy đủ: chi tiết, lồng phôi, mẫu đúc, khuôn đúc, sơ đồ nguyên công, đồ gá A1, kèm bản PDF và mô hình SolidWorks.",
+   "img": [
+    "previews/XDA-CK-0285/1.jpg",
+    "previews/XDA-CK-0285/2.jpg",
+    "previews/XDA-CK-0285/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0286",
+   "t": "Thiết kế quy trình công nghệ gia công cán đưa tay đập (sản lượng 20.000 chiếc/năm)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 38,
+   "bv": 9,
+   "f": ".docx .dwg",
+   "mb": 3.3,
+   "d": "2026-12-20",
+   "mt": "Đồ án Công nghệ chế tạo máy chi tiết cán đưa tay đập, sản lượng 20.000 chiếc/năm (bài làm khác với mã XDA-CK-0285). Thuyết minh Word 38 trang: phân tích chi tiết, dạng sản xuất, chọn phôi đúc, khuôn đúc, thiết kế nguyên công, lượng dư, chế độ cắt, thiết kế đồ gá khoan – doa. Bản vẽ AutoCAD: chi tiết, sơ đồ đúc, sơ đồ nguyên công tiện, kết cấu nguyên công, đồ gá khoét – doa.",
+   "img": [
+    "previews/XDA-CK-0286/1.jpg",
+    "previews/XDA-CK-0286/2.jpg",
+    "previews/XDA-CK-0286/3.jpg",
+    "previews/XDA-CK-0286/4.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0287",
+   "t": "Thiết kế quy trình công nghệ gia công chén dầu chân cọc (chưa kèm bản vẽ CAD)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 52,
+   "bv": 0,
+   "f": ".doc",
+   "mb": 1.1,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 52 trang quy trình công nghệ gia công chi tiết chén dầu chân cọc (chi tiết dạng bạc, gang): phân tích chức năng, dạng sản xuất, tính lượng dư, chế độ cắt và thời gian cho các nguyên công tiện, khoan, khoét rãnh chứa dầu, doa, mài, tính toán đồ gá. Bộ này chỉ có thuyết minh, KHÔNG kèm bản vẽ CAD; thuyết minh không có trang bìa.",
+   "img": [
+    "previews/XDA-CK-0287/1.jpg",
+    "previews/XDA-CK-0287/2.jpg",
+    "previews/XDA-CK-0287/3.jpg"
+   ]
   }
  ]
 }
