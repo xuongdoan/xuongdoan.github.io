@@ -6354,6 +6354,406 @@
     "previews/XDA-CK-0304/2.jpg",
     "previews/XDA-CK-0304/3.jpg"
    ]
+  },
+  {
+   "ma": "XDA-CK-0305",
+   "t": "Thiết kế quy trình công nghệ gia công đĩa xích (bản 2)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 43,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 1.2,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 43 trang (kèm lời nói đầu, mục lục) quy trình công nghệ gia công đĩa xích: phân tích chi tiết, chọn phôi, thiết kế nguyên công, lượng dư, chế độ cắt, đồ gá. Bản vẽ AutoCAD tổng hợp chi tiết, nguyên công, đồ gá. Bài làm khác với XDA-CK-0251. Thuyết minh soạn bằng font VNI/TCVN3; nếu chữ hiển thị lỗi, cần cài bộ font tương ứng. Nguồn: tài liệu tổng hợp lấy từ website khác (thư mục DA_CNTMC_ccmTnut_com), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-CK-0305/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0306",
+   "t": "Thiết kế quy trình công nghệ gia công thân hộp đảo chiều",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 37,
+   "bv": 1,
+   "f": ".doc .dwg",
+   "mb": 0.8,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 37 trang quy trình công nghệ gia công thân hộp đảo chiều (chi tiết dạng hộp): phân tích chi tiết, chọn phôi, thiết kế nguyên công, lượng dư, chế độ cắt, đồ gá. Bản vẽ AutoCAD chi tiết và nguyên công. Thuyết minh soạn bằng font VNI/TCVN3; nếu chữ hiển thị lỗi, cần cài bộ font tương ứng. Nguồn: tài liệu tổng hợp lấy từ website khác (thư mục DA_CNTMC_ccmTnut_com), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-CK-0306/1.jpg",
+    "previews/XDA-CK-0306/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0307",
+   "t": "Thiết kế quy trình công nghệ gia công thân hộp truyền lực",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 56,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 9.3,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 56 trang (kèm file phần VII) quy trình công nghệ gia công thân hộp truyền lực: phân tích chi tiết, chọn phôi, thiết kế nguyên công, lượng dư, chế độ cắt, thiết kế đồ gá. Bản vẽ AutoCAD: bảng kết cấu nguyên công khổ A0 và bản vẽ đồ gá. Thuyết minh soạn bằng font VNI/TCVN3; nếu chữ hiển thị lỗi, cần cài bộ font tương ứng. Nguồn: tài liệu tổng hợp lấy từ website khác (thư mục DA_CNTMC_ccmTnut_com), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-CK-0307/1.jpg",
+    "previews/XDA-CK-0307/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0308",
+   "t": "Thiết kế quy trình công nghệ gia công thân hộp giảm tốc",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 88,
+   "bv": 7,
+   "f": ".doc .dwg",
+   "mb": 4.0,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 88 trang quy trình công nghệ gia công thân hộp giảm tốc: phân tích chi tiết, chọn phôi, thiết kế các nguyên công, lượng dư, chế độ cắt, thiết kế đồ gá. Bản vẽ AutoCAD: lồng phôi, 4 bản A0 sơ đồ nguyên công, bản vẽ nguyên công, đồ gá. Thuyết minh soạn bằng font VNI/TCVN3; nếu chữ hiển thị lỗi, cần cài bộ font tương ứng. Nguồn: tài liệu tổng hợp lấy từ website khác (thư mục DA_CNTMC_ccmTnut_com), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-CK-0308/1.jpg",
+    "previews/XDA-CK-0308/2.jpg",
+    "previews/XDA-CK-0308/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0309",
+   "t": "Thiết kế quy trình công nghệ gia công thân đỡ",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 42,
+   "bv": 3,
+   "f": ".doc .dwg",
+   "mb": 5.2,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 42 trang quy trình công nghệ gia công thân đỡ: phân tích chi tiết, chọn phôi đúc, thiết kế nguyên công, lượng dư, chế độ cắt, đồ gá. Bản vẽ AutoCAD: đề tài – chi tiết – lồng phôi, vật đúc, bản vẽ kết cấu nguyên công. Thuyết minh soạn bằng font VNI/TCVN3; nếu chữ hiển thị lỗi, cần cài bộ font tương ứng. Nguồn: tài liệu tổng hợp lấy từ website khác (thư mục DA_CNTMC_ccmTnut_com), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-CK-0309/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0310",
+   "t": "Thiết kế quy trình công nghệ gia công vỏ bơm ly tâm (chưa kèm bản vẽ CAD)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 58,
+   "bv": 0,
+   "f": ".doc",
+   "mb": 1.2,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 58 trang quy trình công nghệ gia công vỏ bơm ly tâm: xác định dạng sản xuất, phân tích chi tiết, chọn phôi, biện pháp gia công các bề mặt, thiết kế 15 nguyên công (tiện, khoan, mài lỗ trụ…), lượng dư, chế độ cắt. Bộ này chỉ có thuyết minh, KHÔNG kèm bản vẽ CAD. Nguồn: tài liệu tổng hợp lấy từ website khác (thư mục DA_CNTMC_ccmTnut_com), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-CK-0310/1.jpg",
+    "previews/XDA-CK-0310/2.jpg",
+    "previews/XDA-CK-0310/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0311",
+   "t": "Thiết kế quy trình công nghệ gia công gối đỡ (bản thuyết minh 20 trang)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 20,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 2.0,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 20 trang quy trình công nghệ gia công gối đỡ và bản vẽ AutoCAD sơ đồ nguyên công. Thuyết minh ngắn, chưa trình bày chi tiết như các bộ đầy đủ. Thuyết minh soạn bằng font VNI/TCVN3; nếu chữ hiển thị lỗi, cần cài bộ font tương ứng. Nguồn: tài liệu tổng hợp lấy từ website khác (thư mục DA_CNTMC_ccmTnut_com), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-CK-0311/1.jpg",
+    "previews/XDA-CK-0311/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0312",
+   "t": "Thiết kế quy trình công nghệ gia công thân bơm ly tâm (chưa kèm bản vẽ CAD)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 42,
+   "bv": 0,
+   "f": ".doc",
+   "mb": 1.4,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 42 trang quy trình công nghệ gia công thân bơm ly tâm (dạng sản xuất loạt lớn, phôi đúc): thiết kế các nguyên công tiện lỗ trụ, khoan lỗ mặt bích đế…, lượng dư, chế độ cắt; kèm thêm một bản thuyết minh khác cùng chi tiết (44 trang). Bộ này chỉ có thuyết minh, KHÔNG kèm bản vẽ CAD. Nguồn: tài liệu tổng hợp lấy từ website khác (thư mục DA_CNTMC_ccmTnut_com), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-CK-0312/1.jpg",
+    "previews/XDA-CK-0312/2.jpg",
+    "previews/XDA-CK-0312/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0313",
+   "t": "Thiết kế quy trình công nghệ gia công gối đỡ (bản thuyết minh 43 trang)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 43,
+   "bv": 2,
+   "f": ".doc .dwg",
+   "mb": 2.5,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh 43 trang quy trình công nghệ gia công gối đỡ: phân tích chi tiết, chọn phôi, thiết kế nguyên công, lượng dư, chế độ cắt, đồ gá. Bản vẽ AutoCAD tổng hợp các nguyên công (2 bản CAD). Thuyết minh soạn bằng font VNI/TCVN3; nếu chữ hiển thị lỗi, cần cài bộ font tương ứng. Nguồn: tài liệu tổng hợp lấy từ website khác (thư mục DA_CNTMC_ccmTnut_com), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-CK-0313/1.jpg",
+    "previews/XDA-CK-0313/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0314",
+   "t": "Đồ án Dụng cụ cắt: dao tiện định hình, dao chuốt, dao phay lăn răng (bản 3)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "DCC",
+   "v": 350000,
+   "pg": 25,
+   "bv": 1,
+   "f": ".doc .dwg .xls",
+   "mb": 4.3,
+   "d": "2026-12-20",
+   "mt": "Đồ án Dụng cụ cắt gồm thiết kế dao tiện định hình tròn, dao chuốt và dao phay lăn răng. Thuyết minh 25 trang, bản vẽ AutoCAD các dao, kèm file Excel hỗ trợ tính toán. Bài làm khác với XDA-CK-0180, XDA-CK-0181. Thuyết minh soạn bằng font VNI/TCVN3; nếu chữ hiển thị lỗi, cần cài bộ font tương ứng. Nguồn: tài liệu tổng hợp lấy từ website khác (thư mục DA_CNTMC_ccmTnut_com), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-CK-0314/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-DATN-0009",
+   "t": "Đồ án tốt nghiệp: thiết kế quy trình công nghệ gia công trục khuỷu",
+   "ng": "CK",
+   "lo": "DATN",
+   "mon": "DATN",
+   "v": 350000,
+   "pg": 78,
+   "bv": 10,
+   "f": ".doc .dwg",
+   "mb": 16.7,
+   "d": "2026-12-20",
+   "mt": "Đồ án tốt nghiệp chuyên ngành Công nghệ chế tạo máy về quy trình công nghệ gia công trục khuỷu. Thuyết minh bản in khoảng 78 trang, kèm bản nháp 55 trang và các file phần quy trình, bảng lượng dư, sơ đồ nguyên công. Bộ bản vẽ AutoCAD: chi tiết – lồng phôi, kết cấu trục khuỷu, khoảng 30 nguyên công chia nhiều tờ, đồ gá. Thuyết minh soạn bằng font VNI/TCVN3; nếu chữ hiển thị lỗi, cần cài bộ font tương ứng. Nguồn: tài liệu tổng hợp lấy từ website khác (thư mục DA_CNTMC_ccmTnut_com), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-DATN-0009/1.jpg",
+    "previews/XDA-DATN-0009/2.jpg",
+    "previews/XDA-DATN-0009/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0315",
+   "t": "Thiết kế quy trình công nghệ gia công cần lắc con cóc (thuyết minh chưa đầy đủ)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 0,
+   "bv": 4,
+   "f": ".dwg",
+   "mb": 1.7,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh chưa đầy đủ: bộ này KHÔNG có file thuyết minh, chỉ có bản vẽ AutoCAD: chi tiết – lồng phôi, quy trình công nghệ (các nguyên công gia công lỗ, lỗ dầu), đồ gá. Nguồn: tài liệu tổng hợp lấy từ website khác (thư mục DA_CNTMC_ccmTnut_com), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-CK-0315/1.jpg",
+    "previews/XDA-CK-0315/2.jpg",
+    "previews/XDA-CK-0315/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0316",
+   "t": "Bộ bản vẽ đồ án Công nghệ chế tạo máy – càng gạt (thuyết minh chưa đầy đủ)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 0,
+   "bv": 5,
+   "f": ".dwg",
+   "mb": 0.8,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh chưa đầy đủ: bộ này KHÔNG có file thuyết minh. Thư mục gồm 5 bản vẽ AutoCAD về càng gạt (có hơn một chi tiết càng gạt khác nhau): bản vẽ chi tiết, tập sơ đồ nguyên công, bản vẽ nguyên công. Nguồn: tài liệu tổng hợp lấy từ website khác (thư mục DA_CNTMC_ccmTnut_com), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-CK-0316/1.jpg",
+    "previews/XDA-CK-0316/2.jpg",
+    "previews/XDA-CK-0316/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0317",
+   "t": "Thiết kế quy trình công nghệ gia công trục răng (thuyết minh chưa đầy đủ – bộ 1)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 0,
+   "bv": 5,
+   "f": ".dwg",
+   "mb": 0.5,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh chưa đầy đủ: bộ này KHÔNG có file thuyết minh, chỉ có bản vẽ AutoCAD trục răng: lồng phôi, sơ đồ nguyên công (đến nguyên công xọc răng bao hình), đồ gá phay rãnh then. Nguồn: tài liệu tổng hợp lấy từ website khác (thư mục DA_CNTMC_ccmTnut_com), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-CK-0317/1.jpg",
+    "previews/XDA-CK-0317/2.jpg",
+    "previews/XDA-CK-0317/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0318",
+   "t": "Thiết kế quy trình công nghệ gia công thân van (thuyết minh chưa đầy đủ)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 0,
+   "bv": 7,
+   "f": ".dwg",
+   "mb": 0.6,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh chưa đầy đủ: bộ này KHÔNG có file thuyết minh, chỉ có 7 bản vẽ nguyên công AutoCAD (phay mặt đáy, tiện các lỗ, khoan lỗ, tiện mặt phẳng, phay mặt, khoan lỗ thoát hơi). Tên chi tiết lấy theo tên thư mục nguồn (VAN). Nguồn: tài liệu tổng hợp lấy từ website khác (thư mục DA_CNTMC_ccmTnut_com), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-CK-0318/1.jpg",
+    "previews/XDA-CK-0318/2.jpg",
+    "previews/XDA-CK-0318/3.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0319",
+   "t": "Thiết kế quy trình công nghệ gia công trục L452 (thuyết minh chưa đầy đủ)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 0,
+   "bv": 1,
+   "f": ".dwg",
+   "mb": 1.3,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh chưa đầy đủ: bộ này KHÔNG có file thuyết minh, chỉ có 1 file AutoCAD gồm bản vẽ chi tiết và bản vẽ chi tiết lồng phôi trục L452. Nguồn: tài liệu tổng hợp lấy từ website khác (thư mục DA_CNTMC_ccmTnut_com), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-CK-0319/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0320",
+   "t": "Thiết kế quy trình công nghệ gia công chi tiết dạng bạc (thuyết minh chưa đầy đủ)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 0,
+   "bv": 2,
+   "f": ".dwg .x_t",
+   "mb": 4.6,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh chưa đầy đủ: bộ này KHÔNG có file thuyết minh, chỉ có bản vẽ AutoCAD: tập sơ đồ các nguyên công, bản vẽ đồ gá (dạng phân rã 3D) và mô hình 3D (.x_t).",
+   "img": [
+    "previews/XDA-CK-0320/1.jpg",
+    "previews/XDA-CK-0320/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0321",
+   "t": "Thiết kế quy trình công nghệ gia công gối đỡ (thuyết minh chưa đầy đủ – kèm bản vẽ đồ gá phân rã)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 0,
+   "bv": 3,
+   "f": ".dwg .x_t",
+   "mb": 10.7,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh chưa đầy đủ: file thuyết minh Word trong nguồn bị lỗi, không mở được nên không tính vào bộ. Gồm bản vẽ AutoCAD tập sơ đồ nguyên công, bản vẽ in, bản vẽ đồ gá phân rã và mô hình 3D lắp (.x_t).",
+   "img": [
+    "previews/XDA-CK-0321/1.jpg",
+    "previews/XDA-CK-0321/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0322",
+   "t": "Thiết kế quy trình công nghệ gia công chi tiết đỡ trục (thuyết minh chưa đầy đủ)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 0,
+   "bv": 2,
+   "f": ".dwg",
+   "mb": 1.1,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh chưa đầy đủ: bộ này KHÔNG có file thuyết minh, chỉ có bản vẽ AutoCAD: bản vẽ chi tiết và các nguyên công, bản vẽ phân rã và lắp đồ gá phay mặt dưới.",
+   "img": [
+    "previews/XDA-CK-0322/1.jpg",
+    "previews/XDA-CK-0322/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0323",
+   "t": "Thiết kế quy trình công nghệ gia công trục răng (thuyết minh chưa đầy đủ – bộ 2)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 0,
+   "bv": 2,
+   "f": ".dwg .sldprt .step",
+   "mb": 1.9,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh chưa đầy đủ: bộ này KHÔNG có file thuyết minh, chỉ có bản vẽ AutoCAD chi tiết trục răng, tập sơ đồ nguyên công và mô hình 3D SolidWorks/STEP. Bài làm khác với XDA-CK-0317.",
+   "img": [
+    "previews/XDA-CK-0323/1.jpg",
+    "previews/XDA-CK-0323/2.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0324",
+   "t": "Thiết kế quy trình công nghệ gia công đòn quay gạt (thuyết minh chưa đầy đủ)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 0,
+   "bv": 2,
+   "f": ".dwg",
+   "mb": 2.5,
+   "d": "2026-12-20",
+   "mt": "Thuyết minh chưa đầy đủ: bộ này KHÔNG có file thuyết minh, chỉ có bản vẽ AutoCAD chi tiết – lồng phôi đòn quay gạt (2 phiên bản).",
+   "img": [
+    "previews/XDA-CK-0324/1.jpg"
+   ]
+  },
+  {
+   "ma": "XDA-CK-0325",
+   "t": "Thiết kế quy trình công nghệ gia công chi tiết thân mâm cặp (nguồn 123doc)",
+   "ng": "CK",
+   "lo": "DAMH",
+   "mon": "CNCTM",
+   "v": 350000,
+   "pg": 49,
+   "bv": 0,
+   "f": ".pdf",
+   "mb": 0.4,
+   "d": "2026-12-20",
+   "mt": "Tài liệu PDF 49 trang quy trình công nghệ gia công thân mâm cặp: phân tích chi tiết (các lỗ M10 lắp bánh răng côn…), thiết kế nguyên công, chế độ cắt, thời gian gia công. Trang tài liệu ghi là đồ án tốt nghiệp công nghệ chế tạo máy; chỉ có bản PDF, không kèm bản vẽ CAD. Nguồn: 123doc (nội dung lấy từ website khác), Xưởng Đồ Án chỉ tổng hợp, phân loại lại.",
+   "img": [
+    "previews/XDA-CK-0325/1.jpg",
+    "previews/XDA-CK-0325/2.jpg",
+    "previews/XDA-CK-0325/3.jpg"
+   ]
   }
  ]
 }
